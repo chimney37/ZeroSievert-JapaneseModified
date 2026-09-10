@@ -1,5 +1,5 @@
---- "/mnt/d/SteamLibrary/steamapps/common/ZERO Sievert/ZS_vanilla/languages/japanese/japanese.csv"	2026-08-21 15:25:57.360818400 +0900
-+++ ./japanese.csv	2026-08-21 16:40:28.057305149 +0900
+--- "/mnt/d/SteamLibrary/steamapps/common/ZERO Sievert/ZS_vanilla/languages/japanese/japanese.csv"	2026-09-10 19:16:27.912447100 +0900
++++ ./japanese.csv	2026-09-10 19:32:21.875768998 +0900
 @@ -3,14 +3,14 @@
  00002,menu.main.resume_game,Main Menu,15,続ける
  00003,menu.main.load_game,Main Menu,15,ゲームをロード
@@ -3855,20 +3855,55 @@
  03989,npc.text.there_is_a_letter_in_a_camp_further_west,NPC text,64,西に行った方のキャンプに手紙がある。
  03990,weapon.santa,Weapons,64,サンタ
  03991,ammo.caliber.0_45,Bullet Calibers,16,0.45
-@@ -4094,3 +4094,16 @@
- 04097,ui.popup.exit_survey_body,User Interface Popup,128,ゲームをより良くするためにプレイヤーのフィードバックを集めています
+@@ -4095,23 +4095,36 @@
  04098,ui.popup.exit_survey_open,User Interface Popup,24,アンケートを開く
  04099,ui.popup.exit_survey_close,User Interface Popup,16,終了
-+04100,中文(中华人民共和国),Language,15,中国語(中華人民共和国)
-+04101,한국어,Language,15,韓国語
-+04102,English,Language,15,英語
-+04103,Français,Language,15,フランス語
-+04104,Deutsch,Language,15,ドイツ語
-+04105,Italiano,Language,15,イタリア語
-+04106,中文(台灣),Language,15,中国語(台湾)
-+04107,Polski,Language,15,ポーランド語
-+04108,Русский,Language,15,ロシア語
-+04109,Türkçe,Language,15,トルコ語
-+04110,Português (Brasil),Language,15,ポルトガル語(ブラジル)
-+04111,Español (España),Language,15,スペイン語(スペイン)
-+04112,Español (Latinoamérica),Language,15,スペイン語(ラテンアメリカ)
+ 04100,quest.name.the_underground_railroad,Quest names,64,地下線路
+-04101,quest.objective.follow_old_railway_to_npp_and_extract,Quest objectives,128,ウォッチャー本社から原子力発電所まで地下線路を辿っていき、脱出する
+-04102,quest.objective.turn_off_blue_switch,Quest objectives,64,青色のスイッチをオフにする
+-04103,quest.objective.turn_off_purple_switch,Quest objectives,64,紫色のスイッチをオフにする
+-04104,quest.objective.turn_off_green_switch,Quest objectives,64,緑色のスイッチをオフにする
+-04105,quest.objective.turn_off_red_switch,Quest objectives,64,赤色のスイッチをオフにする
+-04106,quest.objective.find_out_behind_main_door,Quest objectives,64,正門の裏に行ってみる
+-04107,quest.desc.well_done_hunter_machinery_offline,Quest descriptions,1024,よくやったな、ハンター。\n機械の接続を切った今、ウォッチャー本社の入口も開いただろう。\n建物の地下には古い線路がある。クリムゾン社が仕切っていたときの名残だが、原子力発電所までつながっているはずだ。\nウォッチャーの奴らがここを必死に封鎖していたのも、それが理由かもしれないな。\n潜入したら、線路を辿って発電所まで行ってくれ。線路の状態に問題がないことを確認した上で脱出するんだ。\n幸運を祈る、ハンター。
+-04108,quest.desc.good_news_hunter_railway_to_plant,Quest descriptions,1024,いい知らせだ、ハンター！\n発電所につながる線路に問題はなさそうだ。これなら電車も通れるだろう。\n例の事件以来、あの場所に足を踏み入れるのはお前が初めてになる…人間としてはな。\n準備ができたら、車掌に言って連れていってもらえ。\nナイトビジョンゴーグルと、持ってる中で一番いいギアを持っていくんだぞ。あの場所が今どうなっているか、何が待っているのかは誰にも分からない。\nついにこの時が来たな、ハンター。しっかり準備しておけ。
++04101,quest.objective.follow_old_railway_to_npp_and_extract,Quest objectives,128,ウォッチャー本社の地下にある線路を辿って原子力発電所へ向かい、脱出する
++04102,quest.objective.turn_off_blue_switch,Quest objectives,64,青いスイッチをオフにする
++04103,quest.objective.turn_off_purple_switch,Quest objectives,64,紫のスイッチをオフにする
++04104,quest.objective.turn_off_green_switch,Quest objectives,64,緑のスイッチをオフにする
++04105,quest.objective.turn_off_red_switch,Quest objectives,64,赤いスイッチをオフにする
++04106,quest.objective.find_out_behind_main_door,Quest objectives,64,正面扉の奥に何があるか確かめる
++04107,quest.desc.well_done_hunter_machinery_offline,Quest descriptions,1024,よくやった、ハンター！\nウォッチャー本社の入り口も、機械の電源を切った今なら開いているだろう。\n建物の地下には古い線路がある。クリムゾン社が仕切っていたときの名残だが、原子力発電所までつながっているはずだ。\nウォッチャーの奴らがここを必死に封鎖していたのも、それが理由かもしれないな。\n潜入したら、線路を辿って発電所まで行ってくれ。線路の状態に問題がないことを確認した上で脱出するんだ。\n幸運を祈る、ハンター！
++04108,quest.desc.good_news_hunter_railway_to_plant,Quest descriptions,1024,いい知らせだ、ハンター！\n発電所につながる線路に問題はなさそうだ。これなら列車も通れるだろう。\nあの事故以来、あそこに足を踏み入れるのはお前が初めてになる…人間としてはな。\n準備ができたら、車掌に言って連れていってもらえ。\n暗視ゴーグルと、持っている中で一番いいギアを持っていくんだぞ。あの場所が今どうなっているか、何が待っているのかは誰にも分からない。\nついにこの時が来たな、ハンター。しっかり準備しておけ。
+ 04109,quest.name.the_power_plant,Quest names,64,発電所
+-04110,faction.inter.towards_npp,Interfactions,48,発電所に行く
++04110,faction.inter.towards_npp,Interfactions,48,発電所へ向かう
+ 04111,faction.inter.npp_teleport_back,Interfactions,48,テレポートで戻る
+ 04112,npc.text.how_do_i_open_this,NPC text - player tries to open the NPP main door before all four switches are complete,64,これはどうやって開けるんだ？
+ 04113,item.name.letter_zs2,Item name - letter_zs2; research note found in the Nuclear Power Plant,64,研究者の手記
+-04114,faction.inter.pick_up_letter_zs2,Interfactions - prompt to pick up the research note in the Nuclear Power Plant,48,手紙を拾う
+-04115,ui.popup.item_added_to_inventory,User Interface Popup - pickup notification; [ITEM] is replaced with the localized item name; preserve this token,128,[ITEM]がインベントリに追加されました
+-04116,item.document.letter_zs2,Document text - research note found in the Nuclear Power Plant; preserve the \n\n paragraph breaks,2048,説明する機会を得られなかった場合を考えて、この手紙を残しておく。\n\n彼女はずっと「あれ」に話しかけている。これまで会った中でもっとも優秀な同僚が、ここ3週間、終始クリスタルに何かをささやいているのだ。彼女は今や、まったく別の人間になってしまった。\n\n数値は、間もなくオーバーロードが起こることを示している。私の予測が正しければ、これは発電所だけにとどまらない。100キロ以内のすべてに影響を及ぼすだろう。第5プロトコルを発動し、メインの研究室は封鎖した。私が持つ権限でできるのはここまでだ。社内の者たちはすでに心を決めてしまっており、この件に関して懸念を示しているのは私だけのようだ。\n\n最悪の事態になる前に、私は「Zero Sievert」のバンカーに行く。これ以上の手を打てなくてすまない。他の誰かに警告できれば良いのだが、それも無理そうだ。誰かがこれを読んでいる頃には、もう手遅れになっているだろう。
+-04117,map.sign.npp_atmospheric_monitoring_station,Map sign - Nuclear Power Plant atmospheric monitoring station; preserve the \n line break,128,大気観測ステーション\n承認レベル2
+-04118,map.sign.npp_advanced_cellular_research,Map sign - Nuclear Power Plant advanced cellular research; preserve the \n line break,128,高度細胞研究室\n承認レベル4
++04114,faction.inter.pick_up_letter_zs2,Interfactions - prompt to pick up the research note in the Nuclear Power Plant,48,手記を拾う
++04115,ui.popup.item_added_to_inventory,User Interface Popup - pickup notification; [ITEM] is replaced with the localized item name; preserve this token,128,[ITEM]をインベントリに追加しました
++04116,item.document.letter_zs2,Document text - research note found in the Nuclear Power Plant; preserve the \n\n paragraph breaks,2048,説明する機会を得られなかった場合を考えて、この手記を残しておく。\n\n彼女はずっと「あれ」に話しかけている。これまで会った中でもっとも優秀な同僚が、ここ3週間、終始クリスタルに何かをささやいているのだ。彼女は今や、まったく別の人間になってしまった。\n\n数値は、間もなくオーバーロードが起こることを示している。私の予測が正しければ、これは発電所だけにとどまらない。100キロ以内のすべてに影響を及ぼすだろう。第5プロトコルを発動し、メインの研究室は封鎖した。私が持つ権限でできるのはここまでだ。社内の者たちはすでに心を決めてしまっており、この件に関して懸念を示しているのは私だけのようだ。\n\n最悪の事態になる前に、私はバンカー「Zero Sievert」へ向かう。これ以上の手を打てなくてすまない。他の誰かに警告できれば良いのだが、それも無理そうだ。誰かがこれを読んでいる頃には、もう手遅れになっているだろう。
++04117,map.sign.npp_atmospheric_monitoring_station,Map sign - Nuclear Power Plant atmospheric monitoring station; preserve the \n line break,128,大気観測ステーション\nクリアランスレベル2
++04118,map.sign.npp_advanced_cellular_research,Map sign - Nuclear Power Plant advanced cellular research; preserve the \n line break,128,先端細胞研究室\nクリアランスレベル4
+ 04119,map.sign.npp_auxiliary_power_systems,Map sign - Nuclear Power Plant auxiliary power systems; preserve the \n line break,128,予備電源システム\n関係者以外立入禁止
+-04120,map.sign.npp_crystal_extraction_site,Map sign - Nuclear Power Plant crystal extraction site; preserve the \n line break,128,クリスタル採取場\n承認レベル5 - 制限エリア
++04120,map.sign.npp_crystal_extraction_site,Map sign - Nuclear Power Plant crystal extraction site; preserve the \n line break,128,クリスタル採取場\nクリアランスレベル5 - 立入制限区域
++04121,中文(中华人民共和国),Language,15,中国語(中華人民共和国)
++04122,한국어,Language,15,韓国語
++04123,English,Language,15,英語
++04124,Français,Language,15,フランス語
++04125,Deutsch,Language,15,ドイツ語
++04126,Italiano,Language,15,イタリア語
++04127,中文(台灣),Language,15,中国語(台湾)
++04128,Polski,Language,15,ポーランド語
++04129,Русский,Language,15,ロシア語
++04130,Türkçe,Language,15,トルコ語
++04131,Português (Brasil),Language,15,ポルトガル語(ブラジル)
++04132,Español,Language,15,スペイン語
++04133,Español (América Latina),Language,15,スペイン語(ラテンアメリカ)
