@@ -1,5 +1,5 @@
---- "/mnt/d/SteamLibrary/steamapps/common/ZERO Sievert/ZS_vanilla/languages/japanese/japanese.csv"	2026-09-10 19:16:27.912447100 +0900
-+++ ./japanese.csv	2026-09-10 19:32:21.875768998 +0900
+--- "/mnt/d/SteamLibrary/steamapps/common/ZERO Sievert/ZS_vanilla/languages/japanese/japanese.csv"	2026-12-12 14:42:06.473518900 +0900
++++ ./japanese.csv	2026-12-12 14:50:41.670692854 +0900
 @@ -3,14 +3,14 @@
  00002,menu.main.resume_game,Main Menu,15,続ける
  00003,menu.main.load_game,Main Menu,15,ゲームをロード
@@ -1114,8 +1114,8 @@
  01150,npc.interaction.not_much_but_orders_are_orders,"User Interface, interaction with NPC",1400,そこまではない。だが命令は命令だ…
  01151,npc.interaction.not_much_as_you_can_see_this_crystal,"User Interface, interaction with NPC",1400,あまり多くはない...見ての通り、このクリスタルは他のものとは違って、非常に強い放射線を発しているが、格納建造物のおかげで我々は安全だ。\nこの放射線の周波数、そしてその性質もまだ解明できていない。\nしかし、この放射線は他と異なり、催眠術のような効果があるようだ。今までの経験の中でもこんなものは見たことがない。\nザコフに来る前に、ウクライナの古い原子力発電所に似たような場所とクリスタルがあるという噂を聞いた。それ以上のことは知らない。\nあの辺りからの情報はあまり入ってこないんだ。逆にザコフについての情報が外に行くこともあまりないけどな。\nもったいないよな。もっと資源やちゃんとした設備があれば、何かを発見できるかもしれないのに。\nもうこの話はやめたほうがいい。こういう考えは好まれないし、あそこの兵士の誰かに聞かれても困る。
  01152,npc.interaction.nothing_in_particular_some_days_i_need,"User Interface, interaction with NPC",1400,新鮮な空気を吸いたい日もあるから、特段おかしなことではないさ。\nずっとバンカーで生活するのは簡単なことじゃないからな。
--01153,npc.interaction.now_that_you_have_killed_several_green,"User Interface, interaction with NPC",1400,緑軍の兵士を数人殺した今、緑軍に本気を示せたはずだ。\n1つ提案なんだが、アルテモヴィッチと話をし、クリムゾン社のトレーダーをバンカーに潜入させてはどうだ。\nどんなに派閥が争っても、バンカー「Zero Sievert」は安全地帯だ。\nあのバンカーは我々のリーダーや地元政府が勝手に決めたものではなく、国際協定によるものだ。\n我々がアクセスするには武力しかないが、バンカーには民間人が多すぎて、そこから死者を出すことは賢明な政治的行動とは言えない。\nだから、アルテモヴィッチと話し合って妥協点を見つけるんだ。「Zero Sievert」にトレーダーがいれば、我々の懐も潤うだろう。
-+01153,npc.interaction.now_that_you_have_killed_several_green,"User Interface, interaction with NPC",1400,緑軍の兵士を数人殺した今、緑軍に本気を示せたはずだ。\n1つ提案なんだが、アルテモヴィッチと話をし、クリムゾン社のトレーダーをバンカーに潜入させてはどうだ。\nどんなに派閥が争っても、バンカー「Zero Sievert」は安全地帯だ。\nあのバンカーは我々のリーダーや地元政府が勝手に決めたものではなく、国際協定によるものだ。\n我々がアクセスするには武力しかないが、バンカーには民間人が多すぎて、そこから死者を出すことは賢明な政治的行動とは言えない。\nだから、アルテモヴィッチと話し合って妥協点を見つけるんだ。「Zero　Sievert」にトレーダーがいれば、我々の懐も潤うだろう。
+-01153,npc.interaction.now_that_you_have_killed_several_green,"User Interface, interaction with NPC",1400,緑軍の兵士を数人殺した今、緑軍に本気を示せたはずだ。\n1つ提案なんだが、アルテモヴィッチと話をし、クリムゾン社のトレーダーをバンカーに潜入させてはどうだ。\nどんなに派閥が争っても、バンカー「Zero Sievert」は安全地帯だ。\nそれを決めたのは我々のリーダーや地元政府ですらない。あのバンカーに関しては、複数の国際協定があるのだ。\n我々がアクセスするには武力しかないが、バンカーには民間人が多すぎて、そこから死者を出すことは賢明な政治的行動とは言えない。\nだから、アルテモヴィッチと話し合って妥協点を見つけるんだ。「Zero Sievert」にトレーダーがいれば、我々の懐も潤うだろう。
++01153,npc.interaction.now_that_you_have_killed_several_green,"User Interface, interaction with NPC",1400,緑軍の兵士を数人殺した今、緑軍に本気を示せたはずだ。\n1つ提案なんだが、アルテモヴィッチと話をし、クリムゾン社のトレーダーをバンカーに潜入させてはどうだ。\nどんなに派閥が争っても、バンカー「Zero Sievert」は安全地帯だ。\nそれを決めたのは我々のリーダーや地元政府ですらない。あのバンカーに関しては、複数の国際協定があるのだ。\n我々がアクセスするには武力しかないが、バンカーには民間人が多すぎて、そこから死者を出すことは賢明な政治的行動とは言えない。\nだから、アルテモヴィッチと話し合って妥協点を見つけるんだ。「Zero　Sievert」にトレーダーがいれば、我々の懐も潤うだろう。
  01154,npc.interaction.npc_can_give_you_usefull_information,"User Interface, interaction with NPC",1400,NPCは有益な情報や仕事をくれたり、取引したりすることができる。
  01155,npc.interaction.of_any_kind_people_come_in_here_npc,"User Interface, interaction with NPC",1400,色んな人がここに来て、必要なことを教えてくれる。\n私の仕事は、報酬のために外に出てくれる人を見つけることだ。
 -01156,npc.interaction.of_course_it_is_no_mutant_or_bandit,"User Interface, interaction with NPC",1400,もちろんだ！ミュータントもバンディットもあのドアを通ったことはない。
@@ -1384,7 +1384,7 @@
 -01538,skill.value.desc.10_1_enemies_sight_range_per_level,Skill Value Descriptions,128,敵の視界-10%（レベルごとに-1%）\n探知時間100%（レベルごとに+5%）\n探知されていない間のダメージ+10%（レベルごとに+2%）
 -01539,skill.hunter.name.scout,Hunter Skill Name,24,スカウト
 -01540,skill.desc.slightly_looting_speed_nenemies_are,Skill Descriptions,256,ルート速度がわずかに増加する\n敵の姿が見える時間が長くなる\nマップ上の隠しスタッシュが増加する。
--01541,skill.value.desc.10_2_looting_speed_per_level_n20_3,Skill Value Descriptions,128,ルート速度10%（レベルごとに+2%）\n敵の可視時間+3%\n隠しチェスト+30%（レベルごとに+2%）
+-01541,skill.value.desc.10_2_looting_speed_per_level_n20_3,Skill Value Descriptions,128,ルート速度+10%（レベルごとに+2%）\n敵の可視時間+20%（レベルごとに+3%）\n隠しチェスト+30%（レベルごとに+2%）
 -01542,skill.name.shooting,Skill Names,64,射撃
 -01543,skill.desc.increase_your_shooting_abilities,Skill Descriptions,256,射撃能力が向上する
 -01544,skill.value.desc.2_recoil_per_level_n_1_reloading_speed,Skill Value Descriptions,128,反動がレベルごとに-2%\nリロード速度がレベルごとに+1%
@@ -1393,7 +1393,7 @@
 -01547,skill.value.desc.15_2_recoil_per_level_n_5_1_reloading,Skill Value Descriptions,128,反動が-15%（レベルごとに-2%）\nリロード速度が+5%（レベルごとに+1%）
 -01548,skill.gun.name.fast_hands,Gun Skill Name,64,ファスト・ハンド
 -01549,skill.desc.greatly_increase_reloading_speed_and,Skill Descriptions,256,リロード速度が大幅に上昇し、反動がわずかに軽減される
--01550,skill.value.desc.5_1_recoil_per_level_n_20_2_reloading,Skill Value Descriptions,128,反動が-5%（レベルごとに-1%）\nリロード速度+20%（レベルごとに+20%）
+-01550,skill.value.desc.5_1_recoil_per_level_n_20_2_reloading,Skill Value Descriptions,128,反動が-5%（レベルごとに-1%）\nリロード速度+20%（レベルごとに+2%）
 -01551,weapon.type.sniper,Skill Names,64,スナイパー
 -01552,skill.desc.greatly_increase_ergonomic_while,Skill Descriptions,256,照準中、エルゴノミクスが大幅に上昇する。
 -01553,skill.value.desc.100_10_ergonomic_while_aiming_per,Skill Value Descriptions,128,照準中のエルゴノミクスが+100%（レベルごとに+10%）。照準中のダメージが+50%（レベルごとに+8%）
@@ -1469,7 +1469,7 @@
 +01538,skill.value.desc.10_1_enemies_sight_range_per_level,Skill Value Descriptions,128,\n敵の視界-10%（レベルごとに-1%）\n探知時間100%（レベルごとに+5%）\n探知されていない間のダメージ+10%（レベルごとに+2%）
 +01539,skill.hunter.name.scout,Hunter Skill Name,24,偵察\n
 +01540,skill.desc.slightly_looting_speed_nenemies_are,Skill Descriptions,256,\n分捕る速度がわずかに増加する\n敵の姿が見える時間が長くなる\nマップ上の隠しスタッシュが増加する。
-+01541,skill.value.desc.10_2_looting_speed_per_level_n20_3,Skill Value Descriptions,128,\n分捕る速度10%（レベルごとに+2%）\n敵の可視時間+3%\n隠しチェスト+30%（レベルごとに+2%）
++01541,skill.value.desc.10_2_looting_speed_per_level_n20_3,Skill Value Descriptions,128,\n分捕る速度+10%（レベルごとに+2%）\n敵の可視時間+20%（レベルごとに+3%）\n隠しチェスト+30%（レベルごとに+2%）
 +01542,skill.name.shooting,Skill Names,64,射撃\n
 +01543,skill.desc.increase_your_shooting_abilities,Skill Descriptions,256,\n射撃能力が向上する
 +01544,skill.value.desc.2_recoil_per_level_n_1_reloading_speed,Skill Value Descriptions,128,\n反動がレベルごとに-2%\nリロード速度がレベルごとに+1%
@@ -1478,7 +1478,7 @@
 +01547,skill.value.desc.15_2_recoil_per_level_n_5_1_reloading,Skill Value Descriptions,128,\n反動が-15%（レベルごとに-2%）\nリロード速度が+5%（レベルごとに+1%）
 +01548,skill.gun.name.fast_hands,Gun Skill Name,64,素早い手さばき\n
 +01549,skill.desc.greatly_increase_reloading_speed_and,Skill Descriptions,256,\nリロード速度が大幅に上昇し、反動がわずかに軽減される
-+01550,skill.value.desc.5_1_recoil_per_level_n_20_2_reloading,Skill Value Descriptions,128,\n反動が-5%（レベルごとに-1%）\nリロード速度+20%（レベルごとに+20%）
++01550,skill.value.desc.5_1_recoil_per_level_n_20_2_reloading,Skill Value Descriptions,128,\n反動が-5%（レベルごとに-1%）\nリロード速度+20%（レベルごとに+2%）
 +01551,weapon.type.sniper,Skill Names,64,狙撃技術\n
 +01552,skill.desc.greatly_increase_ergonomic_while,Skill Descriptions,256,\n照準中、エルゴノミクスが大幅に上昇する。照準中、ダメージが大幅に上昇する
 +01553,skill.value.desc.100_10_ergonomic_while_aiming_per,Skill Value Descriptions,128,\n照準中のエルゴノミクスが+100%（レベルごとに+10%）。照準中のダメージが+50%（レベルごとに+8%）
@@ -1611,8 +1611,8 @@
  01935,quest.name.what_s_cooking,Quest names,64,何の料理？
  01936,quest.desc.are_you_up_for_a_simple_job_i_need_a,Quest descriptions,1024,簡単な仕事だがやる気はあるか？俺のキッチンに必要なものがあるんだ。
  01937,quest.name.the_lost_backpack,Quest names,64,消えたリュック
--01938,quest.desc.we_lost_contact_with_two_hunters_it,Quest descriptions,1024,2人のハンターと連絡が取れなくなった。森林で襲われたようだ。\n最新の通信によると、1人は森林に残り、もう1人は仮設キャンプの方に逃げたようだ。\nいずれにせよ、まだ生きているとは思えない。バンディットが来る前に遺体を見つけ、彼らの装備を持ってきてくれ。
-+01938,quest.desc.we_lost_contact_with_two_hunters_it,Quest descriptions,1024,2人のハンターと連絡が取れなくなった。森林で襲われたようだ。\n最新の通信によると、1人は森林に残り、もう1人は仮設キャンプの方に逃げたようだ。\nいずれにせよ、まだ生きているとは思えない。ならず者が来る前に遺体を見つけ、彼らの装備を持ってきてくれ。
+-01938,quest.desc.we_lost_contact_with_two_hunters_it,Quest descriptions,1024,2人のハンターと連絡が取れなくなった。森林で襲われたようだ。\n最後の通信によると、1人は森林に残り、もう1人は仮設キャンプの方に逃げたようだ。\nいずれにせよ、まだ生きているとは思えない。バンディットが来る前に遺体を見つけ、彼らの装備を持ってきてくれ。
++01938,quest.desc.we_lost_contact_with_two_hunters_it,Quest descriptions,1024,2人のハンターと連絡が取れなくなった。森林で襲われたようだ。\n最後の通信によると、1人は森林に残り、もう1人は仮設キャンプの方に逃げたようだ。\nいずれにせよ、まだ生きているとは思えない。ならず者が来る前に遺体を見つけ、彼らの装備を持ってきてくれ。
  01939,quest.name.survivalist_makeshift_camp_p_1,Quest names,64,サバイバル：仮設キャンプ p.1
  01940,quest.desc.ready_to_test_your_limits_again_are,Quest descriptions,1024,もう一度自分の限界を試す準備はできたか？どうだ、やる気はあるか？
  01941,quest.name.survivalist_makeshift_camp_p_2,Quest names,64,サバイバル：仮設キャンプ p.2
@@ -1624,7 +1624,7 @@
 +01945,quest.desc.hey_hunter_ni_finished_analyzing_the,Quest descriptions,1024,よう、ハンター！\n書類の分析が終わった。奇妙な紫の結晶の図がたくさん残されていた。方角からすると沼地にあるようだ。\n書類には科学的に調査されたデータはなく、何なのかはよくかわからない。調査チームを沼地に送ったが、連絡が途絶えてしまった。\n彼らが最後にいた位置はわかっているが、嫌な予感がする。誰かと連絡が途絶えたら、それが何を意味するのかもうわかってしまう...\n沼地に行って、調査チームが最後にいた場所に向かえば、何かわかるかもしれない。
  01946,quest.objective.find_the_missing_group,Quest objectives,128,失踪したグループを見つける
  01947,quest.name.the_missing_group_p_2,Quest names,64,失踪したグループ p.2
- 01948,quest.desc.damn_it_na_few_reports_have_come_in,Quest descriptions,1024,ちくしょう！\n偵察隊からいくつか報告があった。とんでもない獣を見たと、いや、仲間がその獣に八つ裂きにされたのを見たという。\nグループ一行もどうやらそれに出くわしたようだ。\nまだ沼地にいる可能性が高い。大きな危険を冒してくれとは言わないが、もし引き受けてくれたら、高額な報酬をやろう。\n幸運を祈る！
+ 01948,quest.desc.damn_it_na_few_reports_have_come_in,Quest descriptions,1024,ちくしょう！\n偵察隊からいくつか報告があった。とんでもない獣を見たと、いや、仲間がその獣に八つ裂きにされたのを見たという。\nグループ一行もどうやらそれに出くわしたようだ。\nまだ沼地にいる可能性が高い。大きな危険を冒してくれとは言わないが、もし引き受けてくれたら、高額な報酬をやろう。\n幸運を祈る、ハンター！
 @@ -1951,7 +1951,7 @@
  01950,quest.name.stylish_one,Quest names,64,スタイリッシュに
  01951,quest.desc.have_you_been_to_the_mall_yet_in_any,Quest descriptions,1024,モールにはもう行ったかい？中をうろついている男のことは知ってるだろう？あの逞しい男だ。\nとにかく、やつのアーマーは信じられないほどの品質なんだ。もしあいつを何回か倒すことができたら、それと同じものを君にやろう。
@@ -1754,16 +1754,16 @@
  02117,quest.name.the_motel_p_1,Quest names,64,モーテル P.1
 -02118,quest.desc.bandits_continue_to_assault_the_train,Quest descriptions,1024,バンディットが森林地区で列車を襲撃しているせいで、仮設キャンプになかなかたどり着けない。\nバンディットと特定標的の排除を頼む。そうすれば、バンディットはしばらく落ち着くだろう。\n\nこの任務が完了したら、緑軍がいるバンカーエリアへの立ち入りを許可しよう。アルテモヴィッチからまだ仕事はもらえないと思うが、取引はできるだろう。
 -02119,quest.desc.well_done_hunter_nnow_that_we_have,Quest descriptions,1024,よくやったぞ、ハンター！\nこれで仮設キャンプに行けるようになったから、古いラジオ局がまだ使えるかどうかようやく確認できるぞ。\nあそこの座標まではわからないが、舗装された場所だからマップ上でも簡単に見つかるだろう。\n君にやってもらいことは、そこへ行って状況を確認することだ。そしてそれを報告してくれ。もし奇妙なアノマリーやミュータントに遭遇しても、無駄な戦いをするな。
--02120,quest.desc.helicopter_blackbox_loot,Quest descriptions,1024,ヘリコプターのブラックボックスから、乗組員が沼地で奇妙な紫のクリスタルを発見していたことがわかった。\nその直後に異常な放射線が放出されたらしい。\nそのクリスタルは沼地の村にあるようなんだが…、いいニュースと悪いニュースがある。悪い方のニュースは、そこには大量のグールがうろついていて、1人で行くのは無理だということ。\nいいニュースは、緑軍とコンタクトを取ったところ、クリスタル確保のために村の掃討に手を貸してくれそうだということだ。\n計画はこうだ、ハンター。\nグールの村に足を踏み入れれば、それは確実に死を意味する。\n村には入口が1つしかない。そこで非常に明るい光を使ってグールをおびき出すようにする。それには夜行うしかないんだ。\n午後10時から午前3時までの間に沼地に行ってくれ。緑軍の兵士たちが待機している。\nリロードが最小限で済むよう、オートマチック系の武器か、マガジン容量の大きいショットガンを持っていくといい。グッドラック！
+-02120,quest.desc.helicopter_blackbox_loot,Quest descriptions,1024,ヘリコプターのブラックボックスから、乗組員が沼地で奇妙な紫のクリスタルを発見していたことがわかった。\nその直後に異常な放射線が放出されたらしい。\nそのクリスタルは沼地の村にあるようなんだが…いいニュースと悪いニュースがある。悪い方のニュースは、そこには大量のグールがうろついていて、1人で行くのは無理だということ。\nいいニュースは、緑軍とコンタクトを取ったところ、クリスタル確保のために村の掃討に手を貸してくれそうだということだ。\n計画はこうだ、ハンター。\nグールの村に足を踏み入れれば、それは確実に死を意味する。\n村には入口が1つしかない。そこで非常に明るい光を使ってグールをおびき出すようにする。それには夜行うしかないんだ。\n午後10時から午前3時までの間に沼地に行ってくれ。緑軍の兵士たちが待機している。\nリロードが最小限で済むよう、オートマチック系の武器か、マガジン容量の大きいショットガンを持っていくといい。グッドラック、ハンター！
 -02121,quest.desc.bunker_intro_alt,Quest descriptions,1024,よう、新入り！バンカー「Zero Sievert」へようこそ。\nどうやってここに来たかは知らないが、正直どうでもいい。\n気を悪くしないで欲しいんだが、毎回新しい顔をたくさん見てるが、戻ってくるのはそのうちの数人しかいない。だから君の顔を覚えてもどうせ時間の無駄だ。\nまずは実力を見せてもらおうか…
 +02118,quest.desc.bandits_continue_to_assault_the_train,Quest descriptions,1024,ならず者が森林地区で列車を襲撃しているせいで、仮設キャンプになかなかたどり着けない。\nならず者と特定標的の排除を頼む。そうすれば、ならず者はしばらく落ち着くだろう。\n\nこの任務が完了したら、緑軍がいるバンカーエリアへの立ち入りを許可しよう。アルテモヴィッチからまだ仕事はもらえないと思うが、取引はできるだろう。
 +02119,quest.desc.well_done_hunter_nnow_that_we_have,Quest descriptions,1024,よくやったぞ、ハンター！\nこれで仮設キャンプに行けるようになったから、古いラジオ局がまだ使えるかどうかようやく確認できるぞ。\nあそこの座標まではわからないが、舗装された場所だからマップ上でも簡単に見つかるだろう。\n君にやってもらいことは、そこへ行って状況を確認することだ。そしてそれを報告してくれ。もし奇妙なアノマリーや突然変異体に遭遇しても、無駄な戦いをするな。
-+02120,quest.desc.helicopter_blackbox_loot,Quest descriptions,1024,ヘリコプターのブラックボックスから、乗組員が沼地で奇妙な紫の結晶を発見していたことがわかった。\nその直後に異常な放射線が放出されたらしい。\nその結晶は沼地の村にあるようなんだが…、いいニュースと悪いニュースがある。悪い方のニュースは、そこには大量のグールがうろついていて、1人で行くのは無理だということ。\nいいニュースは、緑軍とコンタクトを取ったところ、結晶の確保のために村の掃討に手を貸してくれそうだということだ。\n計画はこうだ、ハンター。\nグールの村に足を踏み入れれば、それは確実に死を意味する。\n村には入口が1つしかない。そこで非常に明るい光を使ってグールをおびき出すようにする。それには夜行うしかないんだ。\n午後10時から午前3時までの間に沼地に行ってくれ。緑軍の兵士たちが待機している。\nリロードが最小限で済むよう、オートマチック系の武器か、マガジン容量の大きいショットガンを持っていくといい。グッドラック！
++02120,quest.desc.helicopter_blackbox_loot,Quest descriptions,1024,ヘリコプターのブラックボックスから、乗組員が沼地で奇妙な紫の結晶を発見していたことがわかった。\nその直後に異常な放射線が放出されたらしい。\nその結晶は沼地の村にあるようなんだが…いいニュースと悪いニュースがある。悪い方のニュースは、そこには大量のグールがうろついていて、1人で行くのは無理だということ。\nいいニュースは、緑軍とコンタクトを取ったところ、結晶の確保のために村の掃討に手を貸してくれそうだということだ。\n計画はこうだ、ハンター。\nグールの村に足を踏み入れれば、それは確実に死を意味する。\n村には入口が1つしかない。そこで非常に明るい光を使ってグールをおびき出すようにする。それには夜行うしかないんだ。\n午後10時から午前3時までの間に沼地に行ってくれ。緑軍の兵士たちが待機している。\nリロードが最小限で済むよう、オートマチック系の武器か、マガジン容量の大きいショットガンを持っていくといい。グッドラック、ハンター！
 +02121,quest.desc.bunker_intro_alt,Quest descriptions,1024,よう、新入り！バンカー「Zero　Sievert」へようこそ。\nどうやってここに来たかは知らないが、正直どうでもいい。\n気を悪くしないで欲しいんだが、毎回新しい顔をたくさん見てるが、戻ってくるのはそのうちの数人しかいない。だから君の顔を覚えてもどうせ時間の無駄だ。\nまずは実力を見せてもらおうか…
  02122,quest.desc.ah_as_i_thought_nthe_railroad_was,Quest descriptions,1024,やっぱり！思った通りだ...\n鉄道が水没したのはクリムゾン社の仕業だった。\n賢いな…\nやつらは沼地の下水道にあった古い排水システムを使ったんだ。\nそこはミニマップで簡単に確認できる。下水道に入って、制御バルブを閉めるんだ。幸運を祈る、ハンター！
--02123,quest.desc.very_good_hunter_i_didn_t_expect_you,Quest descriptions,1024,いいぞ、ハンター！よく生きて帰ってこれたな。\nもう1つ仕事があるんだ。数日前、森林の村がバンディットに占拠された時、俺の古い友人があるアイテムを置いていったんだが、それがすごく貴重だと言われているんだ。\n村の南側にある袋の中にあるはずだから、そこに行って取ってきてくれ。
-+02123,quest.desc.very_good_hunter_i_didn_t_expect_you,Quest descriptions,1024,いいぞ、ハンター！よく生きて帰ってこれたな。\nもう1つ仕事があるんだ。数日前、森林の村がならず者に占拠された時、俺の古い友人があるアイテムを置いていったんだが、それがすごく貴重だと言われているんだ。\n村の南側にある袋の中にあるはずだから、そこに行って取ってきてくれ。
- 02124,quest.desc.thanks_to_the_radio_tower_we,Quest descriptions,1024,電波タワーのおかげで、クリムゾン社での会話を傍受できた。\nどうやらやつらは地元政府との間で新たな協定を結び、バンカーへの立ち入りが許可されたようだ…\nまったく、信じられん！\nこのことを聞いたらアルテモヴィッチはどんな顔をするだろう。やつらをここから遠ざけるためにあらゆる手を尽くしたのに、今は受け入れなきゃならないんだからな。\nクリムゾン社はどうやら船でやってきて、工業地区の港に停泊させたいらしい。\nアルテモヴィッチにとって唯一の望みは、それがうまくいかないことだ。すでに最初のハンターたちがあのエリアに大量のグールがいると報告してるから、きっと現実になるだろう。\nさあ、そこでこれは君次第なんだが、ハンター。もしよければ、グールの始末とクリムゾン社がうまく上陸してバンカーに到着できるように手伝ってくれないか？\nそれと、2隻の廃船の間にあるメインドックにGPSを設置するんだ。
+-02123,quest.desc.very_good_hunter_i_didn_t_expect_you,Quest descriptions,1024,いいぞ、ハンター！よく生きて帰ってこれたな。\nもう1つ仕事があるんだ。森林の村がバンディットに占拠された時、俺の古い友人があるアイテムを置いていったんだが、それが今日ではすごく貴重なものだと言われているんだ。\n村の南側にある袋の中にあるはずだから、そこに行って取ってきてくれ。
++02123,quest.desc.very_good_hunter_i_didn_t_expect_you,Quest descriptions,1024,いいぞ、ハンター！よく生きて帰ってこれたな。\nもう1つ仕事があるんだ。森林の村がならず者に占拠された時、俺の古い友人があるアイテムを置いていったんだが、それが今日ではすごく貴重なものだと言われているんだ。\n村の南側にある袋の中にあるはずだから、そこに行って取ってきてくれ。
+ 02124,quest.desc.thanks_to_the_radio_tower_we,Quest descriptions,1024,電波タワーのおかげで、クリムゾン社での会話を傍受できた。\nどうやらやつらは地元政府との間で新たな協定を結び、バンカーへの立ち入り許可を得たようだ…\nまったく、信じられん！\nこのことを聞いたアルテモヴィッチはどんな顔をしただろう。やつらをここから遠ざけるためにあらゆる手を尽くしたのに、今は受け入れなきゃならないんだからな。\nクリムゾン社はどうやら船でやってきて、工業地区の港に停泊させたいらしい。\nアルテモヴィッチにとって唯一の望みは、そこで何かが起きることだ。すでに最初のハンターたちがあのエリアに大量のグールがいると報告してるから、きっと現実になるだろう。\nさあ、そこでこれは君次第なんだが、ハンター。もしよければ、クリムゾン社が無事に上陸してバンカーに到着できるよう、グールを始末してくれないか？\nそれと、2隻の廃船の間にあるメインドックにGPSを設置するんだ。
  02125,quest.desc.great_hunter_nnow_that_we_have_access,Quest descriptions,1024,素晴らしい、ハンター！\nこれでモールに入れるようになった。さて、お次はそこがどうなってるか見てくるんだ。内部を偵察し、店の位置を確認してきてくれ。\nどうだ？この仕事は初めてじゃないって？\nそんなことあるわけがないだろう。\nとにかく話を戻そう...モールに行って、店を見つけてきてくれ。
 -02126,quest.desc.haha_great_hunter_nthe_plan_worked,Quest descriptions,1024,ハハ！素晴らしい、ハンター！\n計画は見事成功だ！あとは村を探索して紫のクリスタルを見つけるだけだ。\n村にはグールがいくつか残っているだろうが、君には問題ないだろう。
 -02127,quest.objective.inspect_the_swamp_village,Quest objectives,128,沼地の村を調査する
@@ -2040,7 +2040,7 @@
 -02566,skill.gun.name.reload_artist_scopes,Gun Skill Name,64,リロードの達人：スコープ
 -02567,skill.gun.desc.allows_you_to_remain_zoomed_in_while,Gun Skill Description,512,スコープを使用中、ズームインしたままリロードできる
 -02568,skill.gun.name.reload_artist_speed_reload,Gun Skill Name,64,リロードの達人：高速リロード
--02569,skill.gun.desc.double_press_the_reload_button_to,Gun Skill Description,512,リロードボタンを2回押すと、弾倉式武器のリロード動作が速くなる。ただし、マガジンに入っている弾薬は消失する。
+-02569,skill.gun.desc.double_press_the_reload_button_to,Gun Skill Description,512,リロードボタンを2回押すと、弾倉式武器のリロード動作が速くなる。ただし、すでにマガジンに入っていた弾薬は消失する。
 -02570,skill.gun.name.run_and_gun,Gun Skill Name,64,ラン・アンド・ガン
 -02571,skill.gun.desc.you_can_now_shoot_this_weapon_while,Gun Skill Description,512,走っている最中でも撃つことができる。
 -02572,skill.gun.name.marksman_awareness,Gun Skill Name,64,マークスマン覚醒
@@ -2079,7 +2079,7 @@
 -02605,skill.gun.name.flank_master,Gun Skill Name,64,側面攻撃マスター
 -02606,skill.gun.desc.if_you_are_undetected_or_not_in_the,Gun Skill Description,512,敵に察知されていない、あるいは敵の視界にいない場合、ダメージブーストが15%追加される。
 -02607,skill.gun.name.steady_sniper,Gun Skill Name,64,不動のスナイパー
--02608,skill.gun.desc.after_hitting_an_enemy_while_scoped,Gun Skill Description,512,スコープを使って敵1体に命中すると、光学十字線のエルゴノミクス値が2秒間2倍になる。
+-02608,skill.gun.desc.after_hitting_an_enemy_while_scoped,Gun Skill Description,512,スコープを使った銃撃が敵1体に命中すると、光学十字線のエルゴノミクス値が2秒間2倍になる。
 -02609,skill.gun.name.reload_artist_double_barrel,Gun Skill Name,64,リロードの達人：ダブルバレル
 -02610,skill.gun.desc.allows_double_barreled_shotguns_to_be,Gun Skill Description,512,ダブルバレルショットガンをリロードする際、1回のリロードで一気に両シェルに充填することができる。
 +02564,skill.gun.name.close_quarters_training,Gun Skill Name,64,近接戦闘訓練\n
@@ -2087,7 +2087,7 @@
 +02566,skill.gun.name.reload_artist_scopes,Gun Skill Name,64,高速装填の達人：スコープ\n
 +02567,skill.gun.desc.allows_you_to_remain_zoomed_in_while,Gun Skill Description,512,\nスコープを使用中、ズームインしたままリロードできる
 +02568,skill.gun.name.reload_artist_speed_reload,Gun Skill Name,64,高速装填の達人：即時弾込め\n
-+02569,skill.gun.desc.double_press_the_reload_button_to,Gun Skill Description,512,\nリロードボタンを2回押すと、弾倉式武器のリロード動作が速くなる。ただし、マガジンに入っている弾薬は消失する。
++02569,skill.gun.desc.double_press_the_reload_button_to,Gun Skill Description,512,\nリロードボタンを2回押すと、弾倉式武器のリロード動作が速くなる。ただし、すでにマガジンに入っていた弾薬は消失する。
 +02570,skill.gun.name.run_and_gun,Gun Skill Name,64,走撃戦\n
 +02571,skill.gun.desc.you_can_now_shoot_this_weapon_while,Gun Skill Description,512,\n走っている最中でも撃つことができる。
 +02572,skill.gun.name.marksman_awareness,Gun Skill Name,64,視覚鋭化\n
@@ -2126,7 +2126,7 @@
 +02605,skill.gun.name.flank_master,Gun Skill Name,64,側面戦術の達人\n
 +02606,skill.gun.desc.if_you_are_undetected_or_not_in_the,Gun Skill Description,512,\n敵に察知されていない、あるいは敵の視界にいない場合、ダメージブーストが15%追加される。
 +02607,skill.gun.name.steady_sniper,Gun Skill Name,64,安定狙撃\n
-+02608,skill.gun.desc.after_hitting_an_enemy_while_scoped,Gun Skill Description,512,\nスコープを使って敵1体に命中すると、光学十字線のエルゴノミクス値が2秒間2倍になる。
++02608,skill.gun.desc.after_hitting_an_enemy_while_scoped,Gun Skill Description,512,\nスコープを使った銃撃が敵1体に命中すると、光学十字線のエルゴノミクス値が2秒間2倍になる。
 +02609,skill.gun.name.reload_artist_double_barrel,Gun Skill Name,64,高速装填の達人：二連式高速装填\n
 +02610,skill.gun.desc.allows_double_barreled_shotguns_to_be,Gun Skill Description,512,\nダブルバレルショットガンをリロードする際、1回のリロードで一気に両シェルを充填することができる。
  02611,ui.perk_points,User Interface,24,パークポイント
@@ -2350,11 +2350,11 @@
 -02829,item.name.violet_crystal,Item names or description,64,バイオレットクリスタル
 -02830,item.name.psy_helmet,Item names or description,64,サイコ・ヘルメット
 -02831,quest.name.the_psy_helmet_p_2,Quest names,64,サイコ・ヘルメットp.2
--02832,quest.desc.so_frolov_is_dead_ni_m_not_surprised,Quest descriptions,1024,そうか、フロロフは死んでいたか。\nまあ、驚かないさ。あそこで生き延びるにはスキルが足りなかったんだな。\nそれで君は今、鍵を持っているな。それを持って仮設キャンプの研究所に行き、エレベーターに乗るんだ。\nあそこでは放射線を使った実験が行われていた。やつらが実験に使った機械を見つけ出し、電子回路の1つを取り出してきてくれ。\nそれがあれば、君が使えるようにサイコ・ヘルメットを調整することができる。
+-02832,quest.desc.so_frolov_is_dead_ni_m_not_surprised,Quest descriptions,1024,そうか、フロロフは死んでいたか。\nまあ、驚かないさ。外で生き延びるにはスキルが足りなかったんだな。\nそれで君は今、鍵を持っているな。それを持って仮設キャンプの研究所に行き、エレベーターに乗るんだ。\nあそこでは放射線を使った実験が行われていた。やつらが実験に使った機械を見つけ出し、電子回路の1つを取り出してきてくれ。\nそれがあれば、君が使えるようにサイコ・ヘルメットを調整できる。
 +02829,item.name.violet_crystal,Item names or description,64,バイオレット結晶
 +02830,item.name.psy_helmet,Item names or description,64,精神防護ヘルメット
 +02831,quest.name.the_psy_helmet_p_2,Quest names,64,精神防護ヘルメットp.2
-+02832,quest.desc.so_frolov_is_dead_ni_m_not_surprised,Quest descriptions,1024,そうか、フロロフは死んでいたか。\nまあ、驚かないさ。あそこで生き延びるにはスキルが足りなかったんだな。\nそれで君は今、鍵を持っているな。それを持って仮設キャンプの研究所に行き、エレベーターに乗るんだ。\nあそこでは放射線を使った実験が行われていた。やつらが実験に使った機械を見つけ出し、電子回路の1つを取り出してきてくれ。\nそれがあれば、君が使えるように精神防護ヘルメットを調整することができる。
++02832,quest.desc.so_frolov_is_dead_ni_m_not_surprised,Quest descriptions,1024,そうか、フロロフは死んでいたか。\nまあ、驚かないさ。外で生き延びるにはスキルが足りなかったんだな。\nそれで君は今、鍵を持っているな。それを持って仮設キャンプの研究所に行き、エレベーターに乗るんだ。\nあそこでは放射線を使った実験が行われていた。やつらが実験に使った機械を見つけ出し、電子回路の1つを取り出してきてくれ。\nそれがあれば、君が使えるように精神防護ヘルメットを調整できる。
  02833,interaction.take_elevator,Interactions,64,エレベーターに乗る
 -02834,quest.desc.the_time_has_come_hunter_ntake_your,Quest descriptions,1024,時は来た、ハンター…\nヘルメットをかぶり、沼地へ急げ。\nクリスタルに立ち向かうのだ…外界の神に立ち向かえ…\n生きて帰ってこれたら、これに終止符を打てるだろう。
 -02835,quest.objective.face_the_crystal_in_the_swamp,Quest objectives,64,沼地のクリスタルに立ち向かう
@@ -2362,8 +2362,8 @@
 +02835,quest.objective.face_the_crystal_in_the_swamp,Quest objectives,64,沼地の結晶に立ち向かう
  02836,quest.name.outer_deity,Quest names,64,外界の神
  02837,quest.name.revelations,Quest names,64,黙示録
--02838,quest.desc.you_are_still_alive_this_is_very,Quest descriptions,1024,生きていたのか…これは実に…興味深い…\nこれが意味するのは…まだわからんが…\n今の時点で言えるのは、始めていいということだ。もう少しの辛抱だ、ハンター。じきに今までの疑問がすべてクリアになる。\n原発であの爆発が起きる直前に何かが起こり、それがこれらすべての出来事を引き起こしたのだろう。\n発電所に知り合いがいてな。彼はあそこのクリスタルのそばで作業をしていたんだ。賢いやつだった。彼はな、研究はどのように進められる予定だったのか、そして結果はどうだったのかと、常識的な質問をいくつも聞いてきたんだ。\n彼に対する私の理解が間違いでないのなら、きっと爆発する前に書類を持って脱出しているはずだ。\n町の北西に位置するオフィスに行って書類を探してきてくれないか。\nついでにやつの家も探してくれ。大きなアパートの1階だ。中心エリアと共産都市エリアに分かれているところだ。
-+02838,quest.desc.you_are_still_alive_this_is_very,Quest descriptions,1024,生きていたのか…これは実に…興味深い…\nこれが意味するのは…まだわからんが…\n今の時点で言えるのは、始めていいということだ。もう少しの辛抱だ、ハンター。じきに今までの疑問がすべてクリアになる。\n原発であの爆発が起きる直前に何かが起こり、それがこれらすべての出来事を引き起こしたのだろう。\n発電所に知り合いがいてな。彼はあそこの結晶のそばで作業をしていたんだ。賢いやつだった。彼はな、研究はどのように進められる予定だったのか、そして結果はどうだったのかと、常識的な質問をいくつも聞いてきたんだ。\n彼に対する私の理解が間違いでないのなら、きっと爆発する前に書類を持って脱出しているはずだ。\n町の北西に位置するオフィスに行って書類を探してきてくれないか。\nついでにやつの家も探してくれ。大きなアパートの1階だ。中心エリアと共産都市エリアに分かれているところだ。
+-02838,quest.desc.you_are_still_alive_this_is_very,Quest descriptions,1024,生きていたのか…これは実に…興味深い…\nこれが意味することは…まだわからんが…\n今の時点で言えるのは、始めていいということだ。もう少しの辛抱だ、ハンター。じきに今までの疑問がすべてクリアになる。\n原発であの爆発が起きる直前に何かが起こり、それがこれらすべての出来事を引き起こしたのだろう。\n私には発電所に知り合いがいてな。彼はあそこのクリスタルと密接に関わる作業をしていたんだ。賢いやつだった。彼はな、研究はどのように進められる予定なのか、そしてどのような影響が出るのかと、倫理的な質問をいくつもしてきたんだ。\n彼に対する私の理解が間違いでないのなら、きっと爆発する前に書類を持って脱出できていたはずだ。\n町の北西に位置するオフィスに行って書類を探してきてくれないか。\nついでにやつの家も探してくれ。大きなアパートの3階だ。中心エリアと昔の共産都市エリアに分かれているところだ。
++02838,quest.desc.you_are_still_alive_this_is_very,Quest descriptions,1024,生きていたのか…これは実に…興味深い…\nこれが意味することは…まだわからんが…\n今の時点で言えるのは、始めていいということだ。もう少しの辛抱だ、ハンター。じきに今までの疑問がすべてクリアになる。\n原発であの爆発が起きる直前に何かが起こり、それがこれらすべての出来事を引き起こしたのだろう。\n私には発電所に知り合いがいてな。彼はあそこの結晶と密接に関わる作業をしていたんだ。賢いやつだった。彼はな、研究はどのように進められる予定なのか、そしてどのような影響が出るのかと、倫理的な質問をいくつもしてきたんだ。\n彼に対する私の理解が間違いでないのなら、きっと爆発する前に書類を持って脱出できていたはずだ。\n町の北西に位置するオフィスに行って書類を探してきてくれないか。\nついでにやつの家も探してくれ。大きなアパートの3階だ。中心エリアと昔の共産都市エリアに分かれているところだ。
  02839,quest.name.the_headquarter,Quest names,64,本社
  02840,quest.name.machinery,Quest names,64,機械
  02841,quest.objective.find_the_entrance_of_the_watcher,Quest objectives,64,ウォッチャー本社入り口を見つける
@@ -2384,7 +2384,7 @@
 +02850,quest.objective.turn_off_the_sixth_machinery,Quest objectives,64,6つ目の機械を停止する
  02851,quest.desc.hey_hunter_nyou_ve_probably_noticed,Quest descriptions,1024,よう、ハンター！\n新しい派閥がマップを侵略しているのにお前も気付いただろう。我々はあいつらをウォッチャーと呼んでいる。\nあいつらはどうやら原発の事件と密接に関わっているようだ。町の北側にあいつらの主要基地がある。大きな広場を抜けたところだ。\nそこへ行き、入れるかどうか確認してきてくれ。今回は偵察だけでいい。その後作戦を練る。
  02852,quest.desc.so_the_entrance_is_blocked_huh_nyou,Quest descriptions,1024,それで、入り口は開かなかったって？\nあの奇妙な機械の電源をオフにする手段を見つけなければな。\n原発が爆発し、町から一斉避難する前に、緑軍が学校に応急処置用のキャンプを設置したんだ。\nあそこで多くの人々が放射線で死んだ…あまりいい光景ではないだろう。\nしかし、学校へ行き、死体の中に書類が埋まってないか見てきてほしい。基地の入り口をブロックしているあの機械についての情報が書いてあるだろう。
- 02853,quest.desc.good_job_hunter_nfrom_the_documents_it,Quest descriptions,1024,よくやった、ハンター！\n書類を見る限り、機械の電源はオフにできそうだ。\n残念なことに、そのスイッチはウォッチャー基地の地下にある。そこへは中から行くことはできない。\n町の公園に行き、裏口を探してみるんだ。グールのやつらがトンネルを作っているはずだ。モールの送電網パイロンのようにな。\nトンネルを抜けて地下に行くんだ。オフにするスイッチは6箇所ある。\n頼んだぞ、ハンター！
+ 02853,quest.desc.good_job_hunter_nfrom_the_documents_it,Quest descriptions,1024,よくやった、ハンター！\n書類を見る限り、機械の電源はオフにできそうだ。\n残念なことに、そのスイッチはウォッチャーの拠点の地下にある。そこへは中から行くことはできない。\n町の公園に行き、別の入口を探してみるんだ。グールのやつらがトンネルを作っているはずだ。モールの送電網パイロンのようにな。\nトンネルを抜けて地下に行くんだ。オフにするスイッチは6箇所ある。\n頼んだぞ、ハンター！
 -02854,npc.interaction.what_next,"User Interface, interaction with NPC",64,次はなんだ？
 +02854,npc.interaction.what_next,"User Interface, interaction with NPC",64,次なる挑戦
  02855,npc.interaction.the_railway_to_get_to_the_nuclear,"User Interface, interaction with NPC",1024,原発に行ける鉄道は数十キロにわたって使用できない。言うまでもなく、放射線量も非常に高い。\nウォッチャーの本社に行って別ルートがないか探すといい。\nもし原発にたどり着けたなら…幸運を祈る、としか言いようがない。グッドラック、ハンター！
@@ -2403,10 +2403,10 @@
  02873,modules_description.modules_tier_2,Modules description,64,モジュールランク2+
  02874,modules_description.energy_restore_rate_50_nhunger_and,Modules description,256,エネルギー回復率+50%\n空腹と渇きの減少率-40%\nケガ回復率+50%\nHP回復率+50%\n被爆回復率+50%
  02875,modules_description.energy_restore_rate_100_ndon_t,Modules description,256,エネルギー回復率+100%\n睡眠中、空腹と渇きは減少しない\nケガ回復率+100%\nHP回復率+300%\n被爆回復率+300%
--02876,modules_description.gain_15_material_when_you_scrap_an_item,Modules description,256,アイテムを1つスクラップすると獲得できる素材が+15%
--02877,modules_description.gain_40_material_when_you_scrap_an_item,Modules description,256,アイテムを1つスクラップすると獲得できる素材が+40%
-+02876,modules_description.gain_15_material_when_you_scrap_an_item,Modules description,256,アイテムを1つ崩すと獲得できる素材が+15%
-+02877,modules_description.gain_40_material_when_you_scrap_an_item,Modules description,256,アイテムを1つ崩すと獲得できる素材が+40%
+-02876,modules_description.gain_15_material_when_you_scrap_an_item,Modules description,256,アイテムを1つスクラップするときに獲得できる素材が+15%
+-02877,modules_description.gain_40_material_when_you_scrap_an_item,Modules description,256,アイテムを1つスクラップするときに獲得できる素材が+40%
++02876,modules_description.gain_15_material_when_you_scrap_an_item,Modules description,256,アイテムを1つ崩すときに獲得できる素材が+15%
++02877,modules_description.gain_40_material_when_you_scrap_an_item,Modules description,256,アイテムを1つ崩すときに獲得できる素材が+40%
  02878,modules_description.a_small_gym_where_you_can_work_out,Modules description,64,筋トレができる小さなジム。\n身体的にプラスの効果を受ける。
  02879,modules_description.stamina_10_n_3kg_max_carried_weight,Modules description,64,スタミナ+10\n最大所持重量+3kg\n疲労減少率-20%
  02880,modules_description.stamina_20_n_6kg_max_carried_weight,Modules description,64,スタミナ+20\n最大所持重量+6kg\n疲労減少率-50%
@@ -2414,8 +2414,8 @@
  02884,modules_description.provide_scrap_ammo_everyday_ncraft,Modules description,64,弾薬のスクラップを毎日提供する\nさらに多くのタイプの弾薬をクラフトできる
  02885,modules_description.you_can_repair_weapons_and_armor_in,Modules description,64,作業台で武器やアーマーを修理できる
  02886,modules_description.repair_an_item_requires_25_less,Modules description,64,必要アイテムの25%少ない素材で修理できる
--02887,npc.interaction.as_you_know_years_after_the_closure_of,"User Interface, interaction with NPC",4096,知っている通り、原発の閉鎖から数年後、クリムゾン社は地下から高レベルの異常な放射線を検出した。そして彼らは地元政府から研究所開設の合意を得た。\n彼らが地下に行ってみると、空洞にこの放射線の発生源となる紫色をしたクリスタルがあるのを発見した。\n数年にも及んだ調査は、製薬や生物学の分野で多大なる進歩を可能にする発見につながり、企業は世界最大の多国籍企業へと成長した。\nここまではすべて正当に行われたかのように見えるが、この書類によると、クリムゾン社が兵器の試作開発のために世界中の政府と膨大な契約をしていたことが分かっている。\n想像するに、この企業がここまで大きくなれたのはこれらの契約によるものだろう。\nさらに、これらの発見から生まれた薬が長期的に見て人々にどう影響を与えるかは、いまだにはっきりしていない。\n道理で、クリムゾン社はこの調査について公にしていないわけだ。しかし、彼らの製品は革新的で、関係者のなかでも、成分の由来や効果について多くの質問を投げかける者はいなかった。\n\n原発で爆発が起こる数時間前に、研究中のクリスタルの中に異常なアノマリーが出現し、皆パニック状態になった。\nどうやら、発電所の総司令官がアノマリーとのインタラクションを指示したようだ。フロロフが書類を持って逃げたのはその時だった。\nクリムゾン社の機器はすべてダウンし、同じ数字列を絶えず繰り返した。\n\n0 1 0 1 0 0 1 1\n0 1 1 1 0 1 0 0\n0 1 1 0 0 0 0 1\n0 1 1 0 1 1 0 0\n0 1 1 0 1 0 1 1\n0 1 1 0 0 1 0 1\n0 1 1 1 0 0 1 0\n\n書類からは何が爆発の引き金になったのかまではわからないが、1つの原因として考えられるのは、対策をひねり出すのに時間がかかったからではなく、アノマリーとの過度なインタラクションによるものだった、ということだ。\nさて、現実に話を戻すと、アノマリーの所へはザコフにあるウォッチャー本社から行くしかない。そこの地下通路が発電所に通じているのだ。\nアノマリーの所に着いたら、それが示す内容に惑わされてはいけない…\nコードを解読して結果を入力するんだ…それですべてが終わる。\nこれ以上教えることはない。ハンター、さあ、君の番だ。
-+02887,npc.interaction.as_you_know_years_after_the_closure_of,"User Interface, interaction with NPC",4096,知っている通り、原発の閉鎖から数年後、クリムゾン社は地下から高レベルの異常な放射線を検出した。そして彼らは地元政府から研究所開設の合意を得た。\n彼らが地下に行ってみると、空洞にこの放射線の発生源となる紫色をした結晶があるのを発見した。\n数年にも及んだ調査は、製薬や生物学の分野で多大なる進歩を可能にする発見につながり、企業は世界最大の多国籍企業へと成長した。\nここまではすべて正当に行われたかのように見えるが、この書類によると、クリムゾン社が兵器の試作開発のために世界中の政府と膨大な契約をしていたことが分かっている。\n想像するに、この企業がここまで大きくなれたのはこれらの契約によるものだろう。\nさらに、これらの発見から生まれた薬が長期的に見て人々にどう影響を与えるかは、いまだにはっきりしていない。\n道理で、クリムゾン社はこの調査について公にしていないわけだ。しかし、彼らの製品は革新的で、関係者のなかでも、成分の由来や効果について多くの質問を投げかける者はいなかった。\n\n原発で爆発が起こる数時間前に、研究中の結晶の中に異常なアノマリーが出現し、皆パニック状態になった。\nどうやら、発電所の総司令官がアノマリーとのインタラクションを指示したようだ。フロロフが書類を持って逃げたのはその時だった。\nクリムゾン社の機器はすべてダウンし、同じ数字列を絶えず繰り返した。\n\n0 1 0 1 0 0 1 1\n0 1 1 1 0 1 0 0\n0 1 1 0 0 0 0 1\n0 1 1 0 1 1 0 0\n0 1 1 0 1 0 1 1\n0 1 1 0 0 1 0 1\n0 1 1 1 0 0 1 0\n\n書類からは何が爆発の引き金になったのかまではわからないが、1つの原因として考えられるのは、対策をひねり出すのに時間がかかったからではなく、アノマリーとの過度なインタラクションによるものだった、ということだ。\nさて、現実に話を戻すと、アノマリーの所へはザコフにあるウォッチャー本社から行くしかない。そこの地下通路が発電所に通じているのだ。\nアノマリーの所に着いたら、それが示す内容に惑わされてはいけない…\nコードを解読して結果を入力するんだ…それですべてが終わる。\nこれ以上教えることはない。ハンター、さあ、君の番だ。
+-02887,npc.interaction.as_you_know_years_after_the_closure_of,"User Interface, interaction with NPC",4096,知っている通り、原発の閉鎖から数年後、クリムゾン社は地下から高レベルの異常な放射線を検出した。そして彼らは地元政府から研究所開設の合意を得た。\n彼らが地下に行ってみると、空洞にこの放射線の発生源である紫色をしたクリスタルがあるのを発見した。\n数年にも及んだ調査は、製薬や生物学の分野で多大なる進歩を可能にする発見につながり、彼らは世界最大の多国籍企業へと成長した。\nここまではすべて真っ当な流れに見えるが、この書類によると、クリムゾン社が兵器の試作開発のために世界中の政府と膨大な数の契約を交わしていたことが分かっている。\n想像するに、この企業がここまで大きくなれたのはこれらの契約によるものだろう。\nさらに、これらの発見から生まれた薬が長期的に見て人々にどう影響を与えるかは、いまだにはっきりしていない。\n道理で、クリムゾン社はこの調査について公にしていないわけだ。しかし、彼らの製品は革新的で、関係者のなかでも、成分の由来や効果について多くの質問を投げかける者はいなかった。\n\n原発で爆発が起こる数時間前に、研究中のクリスタルの中に異常なアノマリーが出現し、皆パニック状態になった。\nしかし、どうやら発電所の総司令官はアノマリーとの接触を執拗に指示したようだ。フロロフが書類を持って逃げたのはその時だった。\nクリムゾン社の機器はすべてダウンし、同じ数字列を絶えず繰り返した。\n\n0 1 0 1 0 0 1 1\n0 1 1 1 0 1 0 0\n0 1 1 0 0 0 0 1\n0 1 1 0 1 1 0 0\n0 1 1 0 1 0 1 1\n0 1 1 0 0 1 0 1\n0 1 1 1 0 0 1 0\n\n書類からは何が爆発の引き金になったのかまではわからないが、1つの原因として考えられるのは、対策をひねり出すのに時間がかかったからではなく、アノマリーとの無理矢理な接触によるものだった、ということだ。\nさて、現在に話を戻すと、アノマリーの所へはザコフにあるウォッチャー本社から行くしかない。そこの地下通路が発電所に通じているのだ。\nアノマリーの所に着いたら、それが示す内容に惑わされてはいけない…\nコードを解読して結果を入力するんだ…それですべてが終わる。\nこれ以上教えることはない。ハンター、さあ、君の番だ。
++02887,npc.interaction.as_you_know_years_after_the_closure_of,"User Interface, interaction with NPC",4096,知っている通り、原発の閉鎖から数年後、クリムゾン社は地下から高レベルの異常な放射線を検出した。そして彼らは地元政府から研究所開設の合意を得た。\n彼らが地下に行ってみると、空洞にこの放射線の発生源である紫色をした結晶があるのを発見した。\n数年にも及んだ調査は、製薬や生物学の分野で多大なる進歩を可能にする発見につながり、彼らは世界最大の多国籍企業へと成長した。\nここまではすべて真っ当な流れに見えるが、この書類によると、クリムゾン社が兵器の試作開発のために世界中の政府と膨大な数の契約を交わしていたことが分かっている。\n想像するに、この企業がここまで大きくなれたのはこれらの契約によるものだろう。\nさらに、これらの発見から生まれた薬が長期的に見て人々にどう影響を与えるかは、いまだにはっきりしていない。\n道理で、クリムゾン社はこの調査について公にしていないわけだ。しかし、彼らの製品は革新的で、関係者のなかでも、成分の由来や効果について多くの質問を投げかける者はいなかった。\n\n原発で爆発が起こる数時間前に、研究中の結晶の中に異常なアノマリーが出現し、皆パニック状態になった。\nしかし、どうやら発電所の総司令官はアノマリーとの接触を執拗に指示したようだ。フロロフが書類を持って逃げたのはその時だった。\nクリムゾン社の機器はすべてダウンし、同じ数字列を絶えず繰り返した。\n\n0 1 0 1 0 0 1 1\n0 1 1 1 0 1 0 0\n0 1 1 0 0 0 0 1\n0 1 1 0 1 1 0 0\n0 1 1 0 1 0 1 1\n0 1 1 0 0 1 0 1\n0 1 1 1 0 0 1 0\n\n書類からは何が爆発の引き金になったのかまではわからないが、1つの原因として考えられるのは、対策をひねり出すのに時間がかかったからではなく、アノマリーとの無理矢理な接触によるものだった、ということだ。\nさて、現在に話を戻すと、アノマリーの所へはザコフにあるウォッチャー本社から行くしかない。そこの地下通路が発電所に通じているのだ。\nアノマリーの所に着いたら、それが示す内容に惑わされてはいけない…\nコードを解読して結果を入力するんだ…それですべてが終わる。\nこれ以上教えることはない。ハンター、さあ、君の番だ。
  02888,npc.interaction.repair_armour_below_class_4,"User Interface, interaction with NPC",256,今の知識では、クラス4未満のアーマーしか修理できない。
  02889,misc.armor_class_is_too_high,,64,アーマーのクラスが高すぎます
  02890,misc.armor_durability_is_too_high,,64,アーマーの耐久値が高すぎます
@@ -2540,10 +2540,10 @@
  02989,displaying_which_ammo_the.current,Displaying which ammo the player is currently holding,48,使用弾薬：
 -02990,quest.objective.second_part_of_the_crystal_documents,Quest objective,128,クリスタルに関する書類（後半部分）
 -02991,quest.objective.first_part_of_the_crystal_documents,Quest objective,128,クリスタルに関する書類（前半部分）
--02992,quest.dialogue.you_are_still_alive_this_is_very,Quest dialogue,512,生きていたのか…これは実に…興味深い…\nこれが意味するのは…まだわからんが…\n今の時点で言えるのは、進めていいということだ。もう少しの辛抱だ、ハンター。じきに今までの疑問がすべてクリアになる。\n原発であの爆発が起きる直前に何かが起こり、それがこれらすべての出来事を引き起こしたのだろう。\n発電所に知り合いがいてな。彼はあそこのクリスタルのそばで作業をしていたんだ。賢いやつだった。彼はな、研究はどのように進められる予定だったのか、そして結果はどうだったのかと、常識的な質問をいくつも聞いてきたんだ。\n彼に対する私の理解が間違いでないのなら、きっと爆発する前に書類を持って脱出しているはずだ。\n町の北西に位置するオフィスに行って書類を探してきてくれないか。\nついでにやつの家も探してくれ。大きなアパートの1階だ。中心エリアと共産都市エリアに分かれているところだ。
+-02992,quest.dialogue.you_are_still_alive_this_is_very,Quest dialogue,512,生きていたのか…これは実に…興味深い…\nこれが意味することは…まだわからんが…\n今の時点で言えるのは、始めていいということだ。もう少しの辛抱だ、ハンター。じきに今までの疑問がすべてクリアになる。\n原発であの爆発が起きる直前に何かが起こり、それがこれらすべての出来事を引き起こしたのだろう。\n私には発電所に知り合いがいてな。彼はあそこのクリスタルと密接に関わる作業をしていたんだ。賢いやつだった。彼はな、研究はどのように進められる予定なのか、そしてどのような影響が出るのかと、倫理的な質問をいくつもしてきたんだ。\n彼に対する私の理解が間違いでないのなら、きっと爆発する前に書類を持って脱出できていたはずだ。\n町の北西に位置するオフィスに行って書類を探してきてくれないか。\nついでにやつの家も探してくれ。大きなアパートの2階だ。中心エリアと昔の共産都市エリアに分かれているところだ。
 +02990,quest.objective.second_part_of_the_crystal_documents,Quest objective,128,その結晶に関する書類（後半部分）
 +02991,quest.objective.first_part_of_the_crystal_documents,Quest objective,128,その結晶に関する書類（前半部分）
-+02992,quest.dialogue.you_are_still_alive_this_is_very,Quest dialogue,512,生きていたのか…これは実に…興味深い…\nこれが意味するのは…まだわからんが…\n今の時点で言えるのは、進めていいということだ。もう少しの辛抱だ、ハンター。じきに今までの疑問がすべてクリアになる。\n原発であの爆発が起きる直前に何かが起こり、それがこれらすべての出来事を引き起こしたのだろう。\n発電所に知り合いがいてな。彼はあそこの結晶のそばで作業をしていたんだ。賢いやつだった。彼はな、研究はどのように進められる予定だったのか、そして結果はどうだったのかと、常識的な質問をいくつも聞いてきたんだ。\n彼に対する私の理解が間違いでないのなら、きっと爆発する前に書類を持って脱出しているはずだ。\n町の北西に位置するオフィスに行って書類を探してきてくれないか。\nついでにやつの家も探してくれ。大きなアパートの1階だ。中心エリアと共産都市エリアに分かれているところだ。
++02992,quest.dialogue.you_are_still_alive_this_is_very,Quest dialogue,512,生きていたのか…これは実に…興味深い…\nこれが意味することは…まだわからんが…\n今の時点で言えるのは、始めていいということだ。もう少しの辛抱だ、ハンター。じきに今までの疑問がすべてクリアになる。\n原発であの爆発が起きる直前に何かが起こり、それがこれらすべての出来事を引き起こしたのだろう。\n私には発電所に知り合いがいてな。彼はあそこの結晶と密接に関わる作業をしていたんだ。賢いやつだった。彼はな、研究はどのように進められる予定なのか、そしてどのような影響が出るのかと、倫理的な質問をいくつもしてきたんだ。\n彼に対する私の理解が間違いでないのなら、きっと爆発する前に書類を持って脱出できていたはずだ。\n町の北西に位置するオフィスに行って書類を探してきてくれないか。\nついでにやつの家も探してくれ。大きなアパートの2階だ。中心エリアと昔の共産都市エリアに分かれているところだ。
  02993,tutorial.ftue.i_should_get_my_gun_out,FTUE text,64,銃を取り出した方が良さそうだ。
 -02994,tutorial.ftue.gun_in_inventory,FTUE text,64,インベントリに銃があったはずだ。
 +02994,tutorial.ftue.gun_in_inventory,FTUE text,64,持ち物に銃があったはずだ。
@@ -2615,7 +2615,7 @@
 +03100,item.name.carret_n82_10_round_magazine,Item Name,64,カレット N82 10連マガジン
 +03101,item.name.carret_n82_5_round_magazine,Item Name,64,カレット N82 5連マガジン
  03102,quest.name.clear_the_way_again,Quest Name,128,また、道を開けてくれ
- 03103,quest.desc.most_of_our_forces_are_focusing_on,Quest description,None,我々の部隊のほとんどはザコフに集中しているが、そのおかげでオレルは仮設キャンプでやりたい放題だ。\nちょうど、かなり特別な武器が手に入ったんだ。オレルを元の場所に戻してくれたら、これをお前にやろう。\n念のために言っておくが、オレルは仮設キャンプの西側にいる。古い駅があるところだ。\nこの仕事をやってくれたら、お前に弾薬も売ってやることができる。だが、次の入荷までは辛抱するんだ。
+ 03103,quest.desc.most_of_our_forces_are_focusing_on,Quest description,None,我々の部隊のほとんどはザコフに集中しているが、そのおかげでオレルは仮設キャンプでやりたい放題だ。\nちょうど、かなり特別な武器が手に入ったんだ、ハンター。オレルの鼻をへし折ってくれたら、これをお前にやろう。\n念のために言っておくが、オレルは仮設キャンプの西側にいる。古い駅があるところだ。\nこの仕事をやってくれたら、弾薬も売ってやれる。だが、次の入荷までは辛抱するんだ。
  03104,item.name.foregrip_desert,Item Name,32,フォアグリップ（デザート）
 @@ -3114,76 +3114,76 @@
  03113,misc.insert.i_want_to_be_rich,Insert,256,お金持ちになりたい
@@ -3078,7 +3078,7 @@
  03452,ui.expert_hunter,"User Interface, exit screen",40,エキスパートハンター
  03453,ui.specialist_hunter,"User Interface, exit screen",40,スペシャリストハンター
  03454,ui.advanced_hunter,"User Interface, exit screen",40,上級ハンター
--03455,stats.experience.unknown_hunter,Stat experience names,64,Unknown Hunter
+-03455,stats.experience.unknown_hunter,Stat experience names,64,名無しのハンター
 -03456,ui.train_type_set,User Interface,128,列車タイプを設定
 +03455,stats.experience.unknown_hunter,Stat experience names,64,名もなきハンター
 +03456,ui.train_type_set,User Interface,128,列車セット済み
@@ -3091,11 +3091,10 @@
  03461,difficulty.menu.custom,Difficulty Menu,32,カスタム
  03462,chest.box,Chests,64,箱
  03463,npc.train,NPCs,48,列車
--03464,ui.in_stash,User Interface,40,保管庫内
+ 03464,ui.in_stash,User Interface,40,スタッシュ内
 -03465,faction.inter.give_medkit,Interfactions,48,メディキットを渡す
 -03466,tutorial.let_s_trade,Tutorial text,128,取引しよう
 -03467,tutorial.letter_for_barman,Tutorial text,128,バーテンダー宛の手紙
-+03464,ui.in_stash,User Interface,40,スタッシュ内
 +03465,faction.inter.give_medkit,Interfactions,48,医療キットを渡す
 +03466,tutorial.let_s_trade,Tutorial text,128,取引する
 +03467,tutorial.letter_for_barman,Tutorial text,128,バーテンダーへの手紙
@@ -3613,7 +3612,7 @@
  03761,misc.insert.just_chilling_drinking_vodka_smoking,Insert,1400,ただのんびり、ウォッカ飲んでタバコ吸ってるだけ。\nそれだけさ。
  03762,misc.insert.zero_sievert_has_been_updated_to_version,Insert,256,『ZERO Sievert』がアップデートされた！最新バージョン：
  03763,misc.insert.savedata_conflict,Insert,256,保存データのコンフリクト
-@@ -3762,49 +3762,49 @@
+@@ -3762,19 +3762,19 @@
  03765,misc.insert.we_found_local_savedata_that_will_be,Insert,256,ローカル保存データが見つかりました。このデータは、クラウドストレージにある新しいデータで上書きされます。\n\n「削除」を選択すると、ローカル保存データはこのデバイスから完全に削除され、クラウドストレージにはアップロードされません。\n\n「保持」を選択すると、ローカル保存データがクラウドにアップロードされます。
  03766,ammo.caliber.45,Bullet Calibers,16,.45
  03767,chest.igor_collected_label,Chests,64,イゴールが集めたアイテム
@@ -3635,28 +3634,19 @@
 -03778,credits.lockit_qa,Credits,64,Lockit QA
 -03779,credits.studio_director,Credits,64,Studio Director
 -03780,credits.localization_manager,Credits,64,Localization Manager
--03781,credits.russian,Credits,64,Russian
--03782,credits.chinese_simplified,Credits,64,Chinese - Simplified
--03783,credits.german,Credits,64,German
--03784,credits.japanese,Credits,64,Japanese
--03785,credits.korean,Credits,64,Korean
--03786,credits.portuguese_brazil,Credits,64,Portuguese - Brazil
--03787,credits.spanish_europe,Credits,64,Spanish - Europe
--03788,credits.spanish_latin_america,Credits,64,Spanish - Latin-America
--03789,credits.font_creation,Credits,64,Font Creation
--03790,achievement.name.that_must_ve_hurt,Achievement Name,48,That Must've Hurt
 +03777,credits.localization,Credits,64,ローカライズ
 +03778,credits.lockit_qa,Credits,64,ロックイットQA
 +03779,credits.studio_director,Credits,64,スタジオディレクター
 +03780,credits.localization_manager,Credits,64,ローカライズマネージャー
-+03781,credits.russian,Credits,64,ロシア語
-+03782,credits.chinese_simplified,Credits,64,中国語（簡体字）
-+03783,credits.german,Credits,64,ドイツ語
-+03784,credits.japanese,Credits,64,日本語
-+03785,credits.korean,Credits,64,韓国語
-+03786,credits.portuguese_brazil,Credits,64,ポルトガル語（ブラジル）
-+03787,credits.spanish_europe,Credits,64,スペイン語（ヨーロッパ）
-+03788,credits.spanish_latin_america,Credits,64,スペイン語（ラテンアメリカ）
+ 03781,credits.russian,Credits,64,ロシア語
+ 03782,credits.chinese_simplified,Credits,64,中国語（簡体字）
+ 03783,credits.german,Credits,64,ドイツ語
+@@ -3783,28 +3783,28 @@
+ 03786,credits.portuguese_brazil,Credits,64,ポルトガル語（ブラジル）
+ 03787,credits.spanish_europe,Credits,64,スペイン語（ヨーロッパ）
+ 03788,credits.spanish_latin_america,Credits,64,スペイン語（ラテンアメリカ）
+-03789,credits.font_creation,Credits,64,Font Creation
+-03790,achievement.name.that_must_ve_hurt,Achievement Name,48,That Must've Hurt
 +03789,credits.font_creation,Credits,64,フォント制作
 +03790,achievement.name.that_must_ve_hurt,Achievement Name,48,今のは痛い
  03791,achievement.name.ready_for_action,Achievement Name,48,臨戦態勢
@@ -3689,7 +3679,7 @@
  03807,achievement.name.hail_to_the_rotking_baby,Achievement Name,48,ロットキングに敬意を
 -03808,achievement.name.dead_drop,Achievement Name,48,Dead Drop
 -03809,achievement.name.one_man_s_trash,Achievement Name,48,One Man's Trash
--03810,achievement.name.crystal_clear,Achievement Name,48,Crystal Clear
+-03810,achievement.name.crystal_clear,Achievement Name,48,クリスタル・クリア
 +03808,achievement.name.dead_drop,Achievement Name,48,デッドドロップ
 +03809,achievement.name.one_man_s_trash,Achievement Name,48,他人のゴミは宝
 +03810,achievement.name.crystal_clear,Achievement Name,48,クリスタルクリア
@@ -3855,7 +3845,7 @@
  03989,npc.text.there_is_a_letter_in_a_camp_further_west,NPC text,64,西に行った方のキャンプに手紙がある。
  03990,weapon.santa,Weapons,64,サンタ
  03991,ammo.caliber.0_45,Bullet Calibers,16,0.45
-@@ -4095,23 +4095,36 @@
+@@ -4095,26 +4095,26 @@
  04098,ui.popup.exit_survey_open,User Interface Popup,24,アンケートを開く
  04099,ui.popup.exit_survey_close,User Interface Popup,16,終了
  04100,quest.name.the_underground_railroad,Quest names,64,地下線路
@@ -3894,16 +3884,274 @@
  04119,map.sign.npp_auxiliary_power_systems,Map sign - Nuclear Power Plant auxiliary power systems; preserve the \n line break,128,予備電源システム\n関係者以外立入禁止
 -04120,map.sign.npp_crystal_extraction_site,Map sign - Nuclear Power Plant crystal extraction site; preserve the \n line break,128,クリスタル採取場\n承認レベル5 - 制限エリア
 +04120,map.sign.npp_crystal_extraction_site,Map sign - Nuclear Power Plant crystal extraction site; preserve the \n line break,128,クリスタル採取場\nクリアランスレベル5 - 立入制限区域
-+04121,中文(中华人民共和国),Language,15,中国語(中華人民共和国)
-+04122,한국어,Language,15,韓国語
-+04123,English,Language,15,英語
-+04124,Français,Language,15,フランス語
-+04125,Deutsch,Language,15,ドイツ語
-+04126,Italiano,Language,15,イタリア語
-+04127,中文(台灣),Language,15,中国語(台湾)
-+04128,Polski,Language,15,ポーランド語
-+04129,Русский,Language,15,ロシア語
-+04130,Türkçe,Language,15,トルコ語
-+04131,Português (Brasil),Language,15,ポルトガル語(ブラジル)
-+04132,Español,Language,15,スペイン語
-+04133,Español (América Latina),Language,15,スペイン語(ラテンアメリカ)
+ 04121,npc.bark.bandit.aimed_at_neutral_1,"NPC bark - Bandits (crude, selfish, lots of swearing) - warns a neutral player who points a gun at it",64,何見てやがる！？
+ 04122,npc.bark.bandit.aimed_at_neutral_2,"NPC bark - Bandits (crude, selfish, lots of swearing) - warns a neutral player who points a gun at it",64,武器向けてんじゃねえぞ、クソ野郎が！
+ 04123,npc.bark.bandit.aimed_at_neutral_3,"NPC bark - Bandits (crude, selfish, lots of swearing) - warns a neutral player who points a gun at it",64,弾をぶち込まれてえなら、そのまま向けてな。
+@@ -4157,8 +4157,8 @@
+ 04160,npc.bark.bandit.grenade_out_1,"NPC bark - Bandits (crude, selfish, lots of swearing) - throws a grenade",64,こいつをくらえ！
+ 04161,npc.bark.bandit.grenade_out_2,"NPC bark - Bandits (crude, selfish, lots of swearing) - throws a grenade",64,取ってみな、ケツ穴野郎！
+ 04162,npc.bark.bandit.grenade_out_3,"NPC bark - Bandits (crude, selfish, lots of swearing) - throws a grenade",64,てめえにプレゼントだ！
+-04163,npc.bark.bandit.danger_1,"NPC bark - Bandits (crude, selfish, lots of swearing) - a grenade lands near it",64,グレネードだ！くそっ！
+-04164,npc.bark.bandit.danger_2,"NPC bark - Bandits (crude, selfish, lots of swearing) - a grenade lands near it",64,ファック、グレネードだ！
++04163,npc.bark.bandit.danger_1,"NPC bark - Bandits (crude, selfish, lots of swearing) - a grenade lands near it",64,手榴弾だ！くそっ！
++04164,npc.bark.bandit.danger_2,"NPC bark - Bandits (crude, selfish, lots of swearing) - a grenade lands near it",64,ファック、手榴弾だ！
+ 04165,npc.bark.bandit.danger_3,"NPC bark - Bandits (crude, selfish, lots of swearing) - a grenade lands near it",64,動け、早く！
+ 04166,npc.bark.bandit.flash_1,"NPC bark - Bandits (crude, selfish, lots of swearing) - is blinded by a flash grenade",64,目が！ファック！
+ 04167,npc.bark.bandit.flash_2,"NPC bark - Bandits (crude, selfish, lots of swearing) - is blinded by a flash grenade",64,クソも見えやしねえ！
+@@ -4216,10 +4216,10 @@
+ 04219,npc.bark.green_army.reload_spotted_1,"NPC bark - Green Army (soldiers, firm military commands) - sees the enemy reloading",64,敵がリロードしている、突撃しろ！
+ 04220,npc.bark.green_army.reload_spotted_2,"NPC bark - Green Army (soldiers, firm military commands) - sees the enemy reloading",64,標的はリロード中だ、進め！
+ 04221,npc.bark.green_army.grenade_out_1,"NPC bark - Green Army (soldiers, firm military commands) - throws a grenade",64,手榴弾を投げる！
+-04222,npc.bark.green_army.grenade_out_2,"NPC bark - Green Army (soldiers, firm military commands) - throws a grenade",64,グレネードを使う！
+-04223,npc.bark.green_army.grenade_out_3,"NPC bark - Green Army (soldiers, firm military commands) - throws a grenade",64,グレネードを投げるぞ！
+-04224,npc.bark.green_army.danger_1,"NPC bark - Green Army (soldiers, firm military commands) - a grenade lands near it",64,グレネードだ！伏せろ！
+-04225,npc.bark.green_army.danger_2,"NPC bark - Green Army (soldiers, firm military commands) - a grenade lands near it",64,グレネードだ、散れ！
++04222,npc.bark.green_army.grenade_out_2,"NPC bark - Green Army (soldiers, firm military commands) - throws a grenade",64,手榴弾を使う！
++04223,npc.bark.green_army.grenade_out_3,"NPC bark - Green Army (soldiers, firm military commands) - throws a grenade",64,手榴弾を投げるぞ！
++04224,npc.bark.green_army.danger_1,"NPC bark - Green Army (soldiers, firm military commands) - a grenade lands near it",64,手榴弾だ！伏せろ！
++04225,npc.bark.green_army.danger_2,"NPC bark - Green Army (soldiers, firm military commands) - a grenade lands near it",64,手榴弾だ、散れ！
+ 04226,npc.bark.green_army.flash_1,"NPC bark - Green Army (soldiers, firm military commands) - is blinded by a flash grenade",64,視界を奪われた！
+ 04227,npc.bark.green_army.flash_2,"NPC bark - Green Army (soldiers, firm military commands) - is blinded by a flash grenade",64,閃光のせいで何も見えん！
+ 04228,npc.bark.green_army.relocate_1,"NPC bark - Green Army (soldiers, firm military commands) - moves to another position",64,ポジションを変更する！
+@@ -4272,8 +4272,8 @@
+ 04275,npc.bark.crimson.grenade_out_1,"NPC bark - Crimson Corp (American private contractors, casual, money-minded) - throws a grenade",64,手榴弾を投げる！
+ 04276,npc.bark.crimson.grenade_out_2,"NPC bark - Crimson Corp (American private contractors, casual, money-minded) - throws a grenade",64,しゃがめ、手榴弾を投げる！
+ 04277,npc.bark.crimson.grenade_out_3,"NPC bark - Crimson Corp (American private contractors, casual, money-minded) - throws a grenade",64,スペシャル・デリバリーだ！
+-04278,npc.bark.crimson.danger_1,"NPC bark - Crimson Corp (American private contractors, casual, money-minded) - a grenade lands near it",64,グレネードだ！さっさと走れ！
+-04279,npc.bark.crimson.danger_2,"NPC bark - Crimson Corp (American private contractors, casual, money-minded) - a grenade lands near it",64,おいおい、グレネードだぜ！
++04278,npc.bark.crimson.danger_1,"NPC bark - Crimson Corp (American private contractors, casual, money-minded) - a grenade lands near it",64,手榴弾だ！さっさと走れ！
++04279,npc.bark.crimson.danger_2,"NPC bark - Crimson Corp (American private contractors, casual, money-minded) - a grenade lands near it",64,おいおい、手榴弾だぜ！
+ 04280,npc.bark.crimson.flash_1,"NPC bark - Crimson Corp (American private contractors, casual, money-minded) - is blinded by a flash grenade",64,ちっ、見えなくなった！
+ 04281,npc.bark.crimson.flash_2,"NPC bark - Crimson Corp (American private contractors, casual, money-minded) - is blinded by a flash grenade",64,何にも見えやしねえ！
+ 04282,npc.bark.crimson.relocate_1,"NPC bark - Crimson Corp (American private contractors, casual, money-minded) - moves to another position",64,位置を変える。
+@@ -4323,7 +4323,7 @@
+ 04326,npc.bark.hunter.reload_spotted_2,"NPC bark - Hunters (loners, mutter to themselves, mock the player) - sees the enemy reloading",64,リロードするにはタイミングが悪かったな。
+ 04327,npc.bark.hunter.grenade_out_1,"NPC bark - Hunters (loners, mutter to themselves, mock the player) - throws a grenade",64,キャッチしてみな。
+ 04328,npc.bark.hunter.grenade_out_2,"NPC bark - Hunters (loners, mutter to themselves, mock the player) - throws a grenade",64,ほら、持て。
+-04329,npc.bark.hunter.danger_1,"NPC bark - Hunters (loners, mutter to themselves, mock the player) - a grenade lands near it",64,グレネードだ！
++04329,npc.bark.hunter.danger_1,"NPC bark - Hunters (loners, mutter to themselves, mock the player) - a grenade lands near it",64,手榴弾だ！
+ 04330,npc.bark.hunter.danger_2,"NPC bark - Hunters (loners, mutter to themselves, mock the player) - a grenade lands near it",64,おっと、やべえぞ！
+ 04331,npc.bark.hunter.flash_1,"NPC bark - Hunters (loners, mutter to themselves, mock the player) - is blinded by a flash grenade",64,ぐっ、目が！
+ 04332,npc.bark.hunter.flash_2,"NPC bark - Hunters (loners, mutter to themselves, mock the player) - is blinded by a flash grenade",64,見えねえ！
+@@ -4359,8 +4359,8 @@
+ 04362,difficulty.menu.tooltip.npc_loot_backpacks,Difficulty menu tooltips,512,オンにすると、NPCが所有権を持つ死体から予備のリュックを回収する。オフにすると、リュックは死体から回収されない。
+ 04363,difficulty.menu.npc_loot_attachments,Difficulty Menu,32,武器のアタッチメント回収
+ 04364,difficulty.menu.tooltip.npc_loot_attachments,Difficulty menu tooltips,512,オンにすると、NPCが死体から回収しなかった武器のスコープ、マズル、マガジン、およびレイルパーツを回収する。オフにすると武器のアタッチメントは回収されない。
+-04365,difficulty.menu.npc_loot_ammo,Difficulty Menu,32,弾薬およびグレネード回収
+-04366,difficulty.menu.tooltip.npc_loot_ammo,Difficulty menu tooltips,512,オンにすると、NPCが所有権を持つ死体から弾薬とグレネードを回収する。オフにすると、どちらも死体から回収されない。
++04365,difficulty.menu.npc_loot_ammo,Difficulty Menu,32,弾薬および手榴弾回収
++04366,difficulty.menu.tooltip.npc_loot_ammo,Difficulty menu tooltips,512,オンにすると、NPCが所有権を持つ死体から弾薬と手榴弾を回収する。オフにすると、どちらも死体から回収されない。
+ 04367,difficulty.menu.npc_loot_medical,Difficulty Menu,32,医薬品回収
+ 04368,difficulty.menu.tooltip.npc_loot_medical,Difficulty menu tooltips,512,オンにすると、NPCが所有権を持つ死体から薬および注射器を回収する。また、負傷したNPCはその場で医療キットを使用する。オフにすると、医薬品は死体から回収されない。
+ 04369,difficulty.menu.npc_loot_valuables,Difficulty Menu,32,貴重品および物資回収
+@@ -4406,14 +4406,14 @@
+ 04409,item.name.container_bandage_sterilizzata,Item name - container_bandage_sterilizzata; bunker storage container that holds sterilised bandages,64,コンテナ - 滅菌包帯
+ 04410,item.name.container_med_wound_1,Item name - container_med_wound_1; bunker storage container that holds first aid medikits,64,コンテナ - 応急キット
+ 04411,item.name.container_medikit_1,Item name - container_medikit_1; bunker storage container that holds improvised medikits,64,コンテナ - 即興医療キット
+-04412,item.name.container_medikit_2,Item name - container_medikit_2; bunker storage container that holds standard medikits,64,コンテナ - スタンダード医療キット
++04412,item.name.container_medikit_2,Item name - container_medikit_2; bunker storage container that holds standard medikits,64,コンテナ - 標準医療キット
+ 04413,item.name.container_medikit_3,Item name - container_medikit_3; bunker storage container that holds modern medikits,64,コンテナ - 現代医療キット
+ 04414,item.name.container_medikit_long,Item name - container_medikit_long; bunker storage container that holds T-000 medikits,64,コンテナ - 医療キット T-000
+ 04415,item.name.container_pills_anti_rad,Item name - container_pills_anti_rad; bunker storage container that holds anti-rad pills,64,コンテナ - 抗放射線薬
+ 04416,skill.hunter.name.faction_uniform,Hunter Skill Name,,派閥ユニフォーム
+ 04417,skill.hunter.desc.faction_uniform,Hunter Skill Description,,参加している派閥のアーマーを着用していると、アーマーの消耗値が15%減り、所持重量が5kg増加し、スタミナ回復率が15%速くなり、出血の確率が20%下がる。また、死亡した同じ派閥の人物からアイテムを回収することが許可される。
+ 04418,skill.hunter.name.thick_skin,Hunter Skill Name,,鉄の皮膚
+-04419,skill.hunter.desc.thick_skin,Hunter Skill Description,,ミュータントから噛まれても移動速度が下がらなくなり、被ダメージが25%減る。また、噛まれるたびにそのベースダメージの半分、ミュータントにダメージを与える。
++04419,skill.hunter.desc.thick_skin,Hunter Skill Description,,突然変異体から噛まれても移動速度が下がらなくなり、被ダメージが25%減る。また、噛まれるたびにそのベースダメージの半分、突然変異体にダメージを与える。
+ 04420,inventory.sort.collect_all,Inventory Sorting UI,,すべて回収
+ 04421,weapon.mod.tr_15_handguard_macpul_n_lok,Weapon Mods,64,TR-15 ハンドガード Macpul N-LOK
+ 04422,weapon.mod.tr_15_stock_macpul_psr,Weapon Mods,64,TR-15 ストック Macpul PSR
+@@ -4456,31 +4456,31 @@
+ 04459,weapon.mod.tactical_pek_laser_black,Weapon Mods,64,タクティカル PEK レーザー（ブラック）
+ 04460,armor.military_afz_r_recon_rig,Armor,64,軍用 AFZ-R リーコンリグ
+ 04461,armor.crimson_cpr_r_recon_rig,Armor,64,クリムゾン CPR-R リーコンリグ
+-04462,armor.standard_xtu_r_recon_rig,Armor,64,スタンダード XTU-R リーコンリグ
++04462,armor.standard_xtu_r_recon_rig,Armor,64,標準 XTU-R リーコンリグ
+ 04463,armor.military_afz_n_hazard_suit,Armor,64,軍用 AFZ-N 化学防護服
+ 04464,armor.crimson_cpr_n_hazard_suit,Armor,64,クリムゾン CPR-N 化学防護服
+ 04465,armor.scientist_f00k_n_hazard_suit,Armor,64,科学者 F00K-N 化学防護服
+ 04466,armor.military_afz_h_heavy_plate,Armor,64,軍用 AFZ-H 重型プレート
+ 04467,armor.crimson_cpr_h_heavy_plate,Armor,64,クリムゾン CPR-H 重型プレート
+-04468,armor.standard_xtu_h_heavy_plate,Armor,64,スタンダード XTU-H 重型プレート
+-04469,armor.bandit_b05_scrap_armor,Armor,64,バンディット B05 スクラップアーマー
+-04470,armor.bandit_b06_scrap_armor,Armor,64,バンディット B06 スクラップアーマー
+-04471,armor.standard_xtu_c_long_coat,Armor,64,スタンダード XTU-C ロングコート
+-04472,armor.bandit_b07_long_coat,Armor,64,バンディット B07 ロングコート
++04468,armor.standard_xtu_h_heavy_plate,Armor,64,標準 XTU-H 重型プレート
++04469,armor.bandit_b05_scrap_armor,Armor,64,ならず者 B05 スクラップアーマー
++04470,armor.bandit_b06_scrap_armor,Armor,64,ならず者 B06 スクラップアーマー
++04471,armor.standard_xtu_c_long_coat,Armor,64,標準 XTU-C ロングコート
++04472,armor.bandit_b07_long_coat,Armor,64,ならず者 B07 ロングコート
+ 04473,weapon.9e_91,Weapons,,9E-91
+ 04474,weapon.ec_9,Weapons,,EC 9
+ 04475,weapon.sp_3nb,Weapons,,SP-3NB
+-04476,weapon.zz_vel_heavy,Weapons,,ZZ VEL （重）
++04476,weapon.zz_vel_heavy,Weapons,,ZZ ヴェル （重）
+ 04477,weapon.mod.9e_91_20_round_magazine,Weapon Mods,,9E-91 20発マガジン
+ 04478,weapon.mod.suppressor_9x39_hush,Weapon Mods,,サプレッサー 9x39 Hush
+-04479,weapon.mod.zz_vel_heavy_rail_handguard,Weapon Mods,,ZZ VEL （重）レイルハンドガード
++04479,weapon.mod.zz_vel_heavy_rail_handguard,Weapon Mods,,ZZ ヴェル （重）レイルハンドガード
+ 04480,ammo.type.9x39mm_pab_9,Ammo Types,,9x39mm PAB-9
+ 04481,item.name.container_9x39mm_pab_9,Item name,,コンテナ - 9x39mm PAB-9
+ 04482,weapon.mod.flash_hider_9x39_strizh,Weapon Mods,,フラッシュハイダー 9x39 Strizh
+ 04483,weapon.mod.suppressor_9x39_tishina,Weapon Mods,,サプレッサー 9x39 Tishina
+ 04484,weapon.mod.9e_91_rail_handguard,Weapon Mods,,9E-91 レイルハンドガード
+-04485,weapon.mod.zz_vel_30_round_polymer_magazine,Weapon Mods,,ZZ VEL 30発ポリマーマガジン
+-04486,weapon.mod.zz_vel_heavy_tactical_handguard,Weapon Mods,,ZZ VEL （重）タクティカルハンドガード
++04485,weapon.mod.zz_vel_30_round_polymer_magazine,Weapon Mods,,ZZ ヴェル 30発ポリマーマガジン
++04486,weapon.mod.zz_vel_heavy_tactical_handguard,Weapon Mods,,ZZ ヴェル （重）タクティカルハンドガード
+ 04487,weapon.ohotnik_t_12,Weapons,,Ohotnik T-12
+ 04488,weapon.mod.ohotnik_t_12_collapsible_stock,Weapon Mods,,Ohotnik T-12 折りたたみ式ストック
+ 04489,weapon.mod.ohotnik_t_12_m_lok_forend,Weapon Mods,,Ohotnik T-12 M-LOK フォーレンド
+@@ -4738,7 +4738,7 @@
+ 04932,ui.ux_fire_mode_bolt,"User Interface, item tooltip",18,ボルトアクション
+ 04933,ui.ux_carry_capacity,"User Interface, item tooltip",14,最大所持重量
+ 04934,ui.ux_headset_headlamp,"User Interface, item tooltip",18,ヘッドライト
+-04935,ui.ux_headset_night_vision,"User Interface, item tooltip",18,ナイトビジョン
++04935,ui.ux_headset_night_vision,"User Interface, item tooltip",18,暗視
+ 04936,ui.ux_headset_beam,"User Interface, item tooltip",12,照射範囲
+ 04937,ui.ux_headset_beam_forward,"User Interface, item tooltip",18,前方
+ 04938,ui.ux_headset_beam_all,"User Interface, item tooltip",18,全方向
+@@ -4749,14 +4749,14 @@
+ 04943,ui.ux_compare_mixed,"User Interface, item tooltip",56,装備中の[ITEM]と比べて一長一短
+ 04944,ui.ux_compare_with,"User Interface, item tooltip",48,装備中の[ITEM]との比較
+ 04945,ui.ux_compare_empty,"User Interface, item tooltip",48,空きスロットを埋める
+-04946,ui.ux_loot_badges,Setting name,30,ルート比較アイコン
+-04947,ui.ux_loot_badges_desc,Setting Description,220,コンテナ内、地面、トレーダーのルートに小さな印が付き、装備中の物と比較します。上矢印は優れている、下矢印は劣る、プラスマイナスは一長一短、プラスは空きスロットを埋めます。
++04946,ui.ux_loot_badges,Setting name,30,戦利品比較アイコン
++04947,ui.ux_loot_badges_desc,Setting Description,220,コンテナ内、地面、トレーダーの戦利品に小さな印が付き、装備中の物と比較します。上矢印は優れている、下矢印は劣る、プラスマイナスは一長一短、プラスは空きスロットを埋めます。
+ 04948,ui.ux_firepower,"User Interface, item tooltip",12,火力
+ 04949,trade.barter.nw_krampus_horn,Barter,72,クランプスの角
+ 04950,ui.map_locked_hint,"User Interface, map selection",120,解放条件：[NPC_NAME]の「[QUEST_NAME]」を完了する
+ 04951,ui.map_locked_hint_no_npc,"User Interface, map selection",120,解放条件：「[QUEST_NAME]」を完了する
+ 04952,ui.ux_diff_search_time,Difficulty Menu,32,コンテナを漁る時間
+-04953,ui.ux_diff_search_time_desc,Difficulty menu tooltips,512,コンテナ内のアイテム1つを漁るのにかかる時間。1.00 = 1アイテムにつき1秒、0.75 = 0.75秒。ルート速度を上げるスキルやパークでさらに短縮される。
++04953,ui.ux_diff_search_time_desc,Difficulty menu tooltips,512,コンテナ内のアイテム1つを漁るのにかかる時間。1.00 = 1アイテムにつき1秒、0.75 = 0.75秒。分捕る速度を上げるスキルやパークでさらに短縮される。
+ 04954,ui.ux_extract_hold_still,"User Interface, extraction zone hint",40,動かずに待機して脱出
+ 04955,npc.text.ux_harm_hunger_cost,Player bark,96,腹が減って死にそうだ。これじゃあまり運べねえ。
+ 04956,npc.text.ux_harm_thirst_cost,Player bark,96,喉がカラカラだ。漁るのに時間がかかる。
+@@ -4767,7 +4767,7 @@
+ 04961,ui.ux_health_bars_row,Setting name,40,敵の体力バー：[MODE]
+ 04962,ui.ux_health_bars_auto,Setting option,16,オート
+ 04963,ui.ux_enemy_health_bars_desc,Setting Description,128,ダメージを受けた敵の上に数秒間体力バーを表示します。オートは難易度に従い、チルとスタンダードでオンになります。
+-04964,ui.ux_grenade_throw_row,"User Interface, settings",48,グレネード投てき：[MODE]
++04964,ui.ux_grenade_throw_row,"User Interface, settings",48,手榴弾投てき：[MODE]
+ 04965,ui.ux_grenade_throw_hold,"User Interface, settings",24,長押しで狙う
+ 04966,ui.ux_grenade_throw_tap,"User Interface, settings",24,短押し
+ 04967,ui.ux_grenade_throw,"User Interface, HUD",16,投げる
+@@ -5301,14 +5301,14 @@
+ 05495,ui.coop_net_party_host_you,"Co-op sidebar on the main menu, the squad list: your own row when you are also the host of the session. [NAME] = your Steam name. Row ~480 px wide.",,[NAME]（ホスト）  - あなた
+ 05496,ui.coop_net_party_you,"Co-op sidebar on the main menu, the squad list: one row per player. This row is you (the player reading it). [NAME] = your own Steam name; the '- you' marker tells you which row is yours. Row ~480 px wide.",,[NAME]  - あなた
+ 05497,ui.coop_net_you_left_raid,"Co-op status line in the main menu's co-op sidebar, shown to a guest (you) after you chose Exit to main menu during a co-op raid. One line, ~480 px.",,あなたはレイドから退出しました。
+-05498,ui.diff_desc_armor_chance,"Custom difficulty, Loot - Armor tab: description of the 'Class X drop chance' rules. [CLASS] is the armor protection class: '0-3', '4', '5' or '6'. 'Body' = a dead enemy's body. Panel about 500 px wide, wraps.",,遺体にクラス[CLASS]のアーマーが残り、ルートできる確率（%）。
+-05499,ui.diff_desc_armor_durability,"Custom difficulty, Loot - Armor tab: description shared by the 'Class X minimum durability' and 'Class X maximum durability' rules. [CLASS] is the armor protection class: '0-3', '4', '5' or '6'. Panel about 500 px wide, wraps.",,遺体からルートするクラス[CLASS]のアーマーの耐久値は、最小値と最大値の間（%）になります。
++05498,ui.diff_desc_armor_chance,"Custom difficulty, Loot - Armor tab: description of the 'Class X drop chance' rules. [CLASS] is the armor protection class: '0-3', '4', '5' or '6'. 'Body' = a dead enemy's body. Panel about 500 px wide, wraps.",,遺体にクラス[CLASS]のアーマーが残り、分捕れる確率（%）。
++05499,ui.diff_desc_armor_durability,"Custom difficulty, Loot - Armor tab: description shared by the 'Class X minimum durability' and 'Class X maximum durability' rules. [CLASS] is the armor protection class: '0-3', '4', '5' or '6'. Panel about 500 px wide, wraps.",,遺体から分捕るクラス[CLASS]のアーマーの耐久値は、最小値と最大値の間（%）になります。
+ 05500,ui.diff_desc_backpack_tier,"Custom difficulty, Loot tab: description of the 'Backpack Tier 1/2/3' rules. [TIER] is the backpack tier number (1, 2 or 3). The player can take the backpack from the NPC's dead body. Panel about 500 px wide, wraps.",,NPCがティア[TIER]のリュックを背負っていて、遺体から入手できる確率（%）。
+ 05501,ui.diff_desc_carry_weight,"Custom difficulty, Progression tab: description of the 'Minimum Transportable Weight' rule: the base carry weight before bonuses from the backpack, skills and perks. Panel about 500 px wide, wraps.",,リュック、スキル、パークによる増加分を除いた、運べる重量。
+ 05502,ui.diff_desc_exp,"Custom difficulty, Progression tab: description of the 'Skill Experience Multiplier' rule. Panel about 500 px wide.",,獲得するスキル経験値の倍率。
+ 05503,ui.diff_desc_human_hp,"Custom difficulty, Enemies tab: description of the 'Human Health' rule. Panel about 500 px wide.",,人間の敵の体力の倍率。
+ 05504,ui.diff_desc_hunger_thirst,"Custom difficulty, Progression tab: description of the 'Hunger/Thirst Decay Rate' rule. Panel about 500 px wide.",,空腹と渇きが進む速さ。高いほど速くなります。
+-05505,ui.diff_desc_mutant_hp,"Custom difficulty, Enemies tab: description of the 'Mutant Health' rule (mutants are the game's monster enemies). Panel about 500 px wide.",,ミュータントの体力の倍率。
++05505,ui.diff_desc_mutant_hp,"Custom difficulty, Enemies tab: description of the 'Mutant Health' rule (mutants are the game's monster enemies). Panel about 500 px wide.",,突然変異体の体力の倍率。
+ 05506,ui.diff_desc_npc_drop_ammo,"Custom difficulty, Loot tab: description of the 'NPC Ammo Amount' rule. Panel about 500 px wide.",,敵が落とす弾薬の量の倍率。
+ 05507,ui.diff_desc_player_health,"Custom difficulty, Progression tab: description of the 'Character Health' rule. 'Injectors' are medical injection items. 'Your' = the player's. Panel about 500 px wide, wraps.",,基本の最大体力。スキル、食べ物、注射器で増加します。
+ 05508,ui.diff_desc_price_ammo,"Custom difficulty, Trading tab: description of the 'Price: Ammo' rule. Description panel about 500 px wide, wraps.",,トレーダーが売る弾薬の価格の倍率。
+@@ -5532,8 +5532,8 @@
+ 05726,ui.saves_gear_value,Load Game save card: grey column heading over the value of the stash and of the last raid's kit. Short.,,装備の価値
+ 05727,ui.saves_kills_bosses_many,"Load Game save card, under 'Kills': number of boss enemies killed (2+). Last item of a comma-separated list.",,ボス[N]体
+ 05728,ui.saves_kills_bosses_one,"Load Game save card, under 'Kills': one boss enemy killed. Last item of a comma-separated list.",,ボス1体
+-05729,ui.saves_kills_mutants_many,"Load Game save card, under 'Kills': number of mutant creatures killed (0 or 2+). Item of a comma-separated list.",,ミュータント[N]体
+-05730,ui.saves_kills_mutants_one,"Load Game save card, under 'Kills': one mutant creature killed. Item of a comma-separated list.",,ミュータント1体
++05729,ui.saves_kills_mutants_many,"Load Game save card, under 'Kills': number of mutant creatures killed (0 or 2+). Item of a comma-separated list.",,突然変異体[N]体
++05730,ui.saves_kills_mutants_one,"Load Game save card, under 'Kills': one mutant creature killed. Item of a comma-separated list.",,突然変異体1体
+ 05731,ui.saves_kills_people_many,"Load Game save card, under 'Kills': number of humans killed (0 or 2+). First item of a comma-separated list.",,人間[N]人
+ 05732,ui.saves_kills_people_one,"Load Game save card, under 'Kills': one human enemy killed. First item of a comma-separated list (people, mutants, bosses).",,人間1人
+ 05733,ui.saves_kit_value,"Load Game save card, under 'Gear value': value of the gear the player carried into their last raid (expedition). 'Kit' = gear loadout. ₽ = the rouble sign, as the inventory shows money; keep it. One line in a ~320 px column, 24 px font; keep it short.",,前回のレイドのキット [AMOUNT] ₽
+@@ -5573,7 +5573,7 @@
+ 05767,ui.settings_desc_fog_rain,"Settings screen, Display tab: description of the 'Fog/Rain Particles' switch (weather effects). Panel about 500 px wide, wraps.",,屋外の霧と雨、悪天候による暗さ。
+ 05768,ui.settings_desc_fullscreen,"Settings screen, Display tab: description of the 'Fullscreen' switch in the description panel. Panel about 500 px wide, wraps.",,ゲームを画面全体に表示します。
+ 05769,ui.settings_desc_grass_sway,"Settings screen, Display tab: description of the 'Grass Sway' switch (grass moves in the wind). Panel about 500 px wide.",,草が静止せずに揺れます。
+-05770,ui.settings_desc_grenade_throw,"Settings screen, Gameplay tab: description of the 'Grenade throw' choice. 'Hold to aim' and 'Tap' are the two option names already translated (ui.ux_grenade_throw_hold, ui.ux_grenade_throw_tap): use the same words. 'Hold' = keep the key pressed; 'let go' = release it. Panel about 500 px wide, wraps.",,長押しで狙う：グレネードのキーを長押しで狙い、離すと投げます。短押し：従来どおり、すぐにカーソル位置へ飛びます。
++05770,ui.settings_desc_grenade_throw,"Settings screen, Gameplay tab: description of the 'Grenade throw' choice. 'Hold to aim' and 'Tap' are the two option names already translated (ui.ux_grenade_throw_hold, ui.ux_grenade_throw_tap): use the same words. 'Hold' = keep the key pressed; 'let go' = release it. Panel about 500 px wide, wraps.",,長押しで狙う：手榴弾のキーを長押しで狙い、離すと投げます。短押し：従来どおり、すぐにカーソル位置へ飛びます。
+ 05771,ui.settings_difficulty_desc,"Settings screen, Gameplay tab: description for the 'Difficulty' row, a link that opens the custom difficulty screen. 'Save' is a noun: the saved game being played. The bunker is the player's home base; the row only works there. Panel about 500 px wide, wraps.",,このセーブデータの難易度を変更します。バンカーでのみ可能です。
+ 05772,ui.settings_gamepad_layout,"Settings screen, Controller tab: name of a row that opens a page showing every gamepad button and what it does. Also the title of that page, drawn in capitals by the code (write it in normal case). Row label column about 400 px.",,ゲームパッドのボタン配置
+ 05773,ui.settings_gamepad_layout_desc,"Settings screen, Controller tab: description for the 'Gamepad layout' row. 'You' is the player. Panel about 500 px wide, wraps.",,ゲームパッドの各ボタンとその機能。
+@@ -5633,8 +5633,8 @@
+ 05827,ui.ux_c3_lost_with_you,"End-of-raid result screen (the C3 pages: YOU, MAP, RECORDS, SQUAD, HONORS), 1920x1080 GUI, pixel font. Solo death: small line under 'FOUND THIS RAID': the items you found this raid were lost when you died.",,あなたと共に失われた
+ 05828,ui.ux_c3_n_human,"End-of-raid result screen (the C3 pages: YOU, MAP, RECORDS, SQUAD, HONORS), 1920x1080 GUI, pixel font. KILLS tile, the line under the number: killed people. Singular (N = 1). Joined with the mutant count by a comma: '1 human, 2 mutants'.",,人間[N]人
+ 05829,ui.ux_c3_n_humans,"End-of-raid result screen (the C3 pages: YOU, MAP, RECORDS, SQUAD, HONORS), 1920x1080 GUI, pixel font. KILLS tile, line under the number: how many people you killed (N = 2 or more). 'Humans' = human enemies, as opposed to mutants.",,人間[N]人
+-05830,ui.ux_c3_n_mutant,"End-of-raid result screen (the C3 pages: YOU, MAP, RECORDS, SQUAD, HONORS), 1920x1080 GUI, pixel font. KILLS tile, line under the number: killed mutant creatures, singular (N = 1).",,ミュータント[N]体
+-05831,ui.ux_c3_n_mutants,"End-of-raid result screen (the C3 pages: YOU, MAP, RECORDS, SQUAD, HONORS), 1920x1080 GUI, pixel font. KILLS tile, line under the number: how many mutant creatures you killed (N = 2 or more).",,ミュータント[N]体
++05830,ui.ux_c3_n_mutant,"End-of-raid result screen (the C3 pages: YOU, MAP, RECORDS, SQUAD, HONORS), 1920x1080 GUI, pixel font. KILLS tile, line under the number: killed mutant creatures, singular (N = 1).",,突然変異体[N]体
++05831,ui.ux_c3_n_mutants,"End-of-raid result screen (the C3 pages: YOU, MAP, RECORDS, SQUAD, HONORS), 1920x1080 GUI, pixel font. KILLS tile, line under the number: how many mutant creatures you killed (N = 2 or more).",,突然変異体[N]体
+ 05832,ui.ux_c3_n_raids,"End-of-raid result screen (the C3 pages: YOU, MAP, RECORDS, SQUAD, HONORS), 1920x1080 GUI, pixel font. FINAL RECORD page (permadeath run over) header: how many raids the run lasted. [N] = a number.",,レイド[N]回
+ 05833,ui.ux_c3_not_a_record,"End-of-raid result screen (the C3 pages: YOU, MAP, RECORDS, SQUAD, HONORS), 1920x1080 GUI, pixel font. RECORDS page, small muted note at the end of a row: this raid's value did not beat your best.",,記録更新ならず
+ 05834,ui.ux_c3_not_saved,"End-of-raid result screen (the C3 pages: YOU, MAP, RECORDS, SQUAD, HONORS), 1920x1080 GUI, pixel font. FINAL RECORD page, bottom line: the permadeath run is over, so personal records set in the final raid are not stored.",,このレイドの自己ベストは保存されません。
+@@ -5866,8 +5866,8 @@
+ 06241,quest.objective.nw_ice_cores,Quest objectives,128,郊外の貯水池の釣り穴からアイスコアを持ち帰る
+ 06242,trade.barter.nw_ice_core,Barter,72,アイスコア
+ 06243,trade.barter.nw_graphite,Barter,72,原子炉の黒鉛
+-06244,base.upgrade.building_kit_infirmary_4,Upgrade Base Kit,48,ビルディングキット：医務室4
+-06245,base.upgrade.building_kit_forge_4,Upgrade Base Kit,48,ビルディングキット：鍛冶場4
++06244,base.upgrade.building_kit_infirmary_4,Upgrade Base Kit,48,組み立てキット：医務室4
++06245,base.upgrade.building_kit_forge_4,Upgrade Base Kit,48,組み立てキット：鍛冶場4
+ 06246,base.module.desc.medication_l4,Modules description,256,より多くの医薬品を作成できる\n出血確率 -40%\n最大HP +15\n毎分8HP回復\n毎分0.3放射線を除去
+ 06247,base.module.desc.scrap_daily_l4,"Base Module Descriptions, alt c",128,素材、武器、アーマーのスクラップをより多く毎日提供する\nハント中もスクラップできるが、獲得できるアイテムは25%減少する
+ 06248,ui.coop_hud_view_killfeed,"User Interface, co-op settings",48,キルフィード：[VALUE]
+@@ -5942,7 +5942,7 @@
+ 06317,ui.ux_confirm_repair_used_up,"User Interface, inventory",48,キットを使い切りました。
+ 06318,item.desc.ux_repair_kit_weapon,"User Interface, inventory",48,武器にドラッグしてください。
+ 06319,item.desc.ux_repair_kit_armor,"User Interface, inventory",48,アーマーにドラッグしてください。
+-06320,ui.ux_coop_loot_not_now,"User Interface, inventory",128,今はこれをルートできません。もう一度お試しください
++06320,ui.ux_coop_loot_not_now,"User Interface, inventory",128,今はこれを分捕れません。もう一度お試しください
+ 06321,ui.ux_stash_upgrade_max,"User Interface, inventory",48,スタッシュのページはすべて揃っています
+ 06322,item.context.ux_collect,"User Interface, inventory",24,回収
+ 06323,ui.ux_inv_hint_sort,"User Interface, inventory",24,並べ替え
+@@ -6000,7 +6000,7 @@
+ 06375,ui.ux_pda_rec_trade,"User Interface, PDA",48,取引とクエスト
+ 06376,ui.ux_pda_rec_people,"User Interface, PDA",24,人物
+ 06377,ui.ux_pda_rec_bosses,"User Interface, PDA",24,ボス
+-06378,ui.ux_pda_rec_mutants,"User Interface, PDA",24,ミュータント
++06378,ui.ux_pda_rec_mutants,"User Interface, PDA",24,突然変異体
+ 06379,ui.ux_pda_rec_containers,"User Interface, PDA",24,コンテナ
+ 06380,ui.ux_pda_rec_weapons,"User Interface, PDA",24,武器
+ 06381,ui.ux_pda_rec_other,"User Interface, PDA",24,その他
+@@ -6008,7 +6008,7 @@
+ 06383,ui.ux_pda_rec_xp_head,"User Interface, PDA",24,XP
+ 06384,ui.ux_pda_rank_skilled,"User Interface, PDA",48,熟練ハンター
+ 06385,ui.ux_pda_rank_expert,"User Interface, PDA",48,エキスパートハンター
+-06386,ui.ux_pda_rank_master,"User Interface, PDA",48,マスターハンター
++06386,ui.ux_pda_rank_master,"User Interface, PDA",48,名匠ハンター
+ 06387,ui.ux_pda_rank_mythic,"User Interface, PDA",48,ミシックハンター
+ 06388,ui.ux_pda_level,"User Interface, PDA",24,レベル[N]
+ 06389,ui.ux_pda_pick,"User Interface, PDA",24,選択
+@@ -6152,9 +6152,22 @@
+ 06527,credits.early_access_and,"Credits, heading line 1 of 2: EARLY ACCESS AND / 1.0 RELEASE CREDITS",48,アーリーアクセスおよび
+ 06528,credits.release_credits_1_0,"Credits, heading line 2 of 2: EARLY ACCESS AND / 1.0 RELEASE CREDITS",48,1.0リリース クレジット
+ 06529,ui.ux_dir_central,"The compass word for the middle of a raid map, in the set ui.ux_dir_n ... ui.ux_dir_nw (lower case, as those). Room: One word inside a sentence, as north / south-west.",16,中央
+-06530,ui.pet_kennel_note_title,Underdogs: title of the note pinned to Nina's shut door (and its [F] interaction row) when the DLC is not owned,24,ニーナからのメモ
+-06531,ui.pet_kennel_note_body,"Underdogs: the note on Nina's shut door. Nina, the dog trainer, is moving into the bunker with her dogs. Casual handwritten note.",90,犬たちと引っ越してくるよ。もうすぐ着くからね！
+-06532,ui.pet_kennel_note_sign,Underdogs: signature under the note on Nina's door. Nina is a woman (feminine forms).,40,- ニーナ（ドッグトレーナー）
+-06533,ui.ux_key_hints,"Settings, Interface tab, toggle row name: the key hint strips at the foot of the screen and the key prompts in the corner",32,キーヒントバー
+-06534,ui.ux_key_hints_desc,"Settings, description of the Key hint bars toggle (ui.ux_key_hints)",160,画面下部のキーヒントと、画面隅のキー操作表示を表示します。
+-06535,ui.ux_helper_dialogue_desc,"Settings, description of the Helper Dialogue toggle: tutorial lines spoken by the player character and NPCs",160,キャラクターやNPCがチュートリアルのヒントを出し、新規プレイヤーをサポートします。
++06530,ui.pet_kennel_note_title,Underdogs: title of the note pinned to Nina's shut door (and its [F] interaction row) when the DLC is not owned,24,ニーナからのメモ
++06531,ui.pet_kennel_note_body,"Underdogs: the note on Nina's shut door. Nina, the dog trainer, is moving into the bunker with her dogs. Casual handwritten note.",90,犬たちと引っ越してくるよ。もうすぐ着くからね！
++06532,ui.pet_kennel_note_sign,Underdogs: signature under the note on Nina's door. Nina is a woman (feminine forms).,40,- ニーナ（ドッグトレーナー）
++06533,ui.ux_key_hints,"Settings, Interface tab, toggle row name: the key hint strips at the foot of the screen and the key prompts in the corner",32,キーヒントバー
++06534,ui.ux_key_hints_desc,"Settings, description of the Key hint bars toggle (ui.ux_key_hints)",160,画面下部のキーヒントと、画面隅のキー操作表示を表示します。
++06535,ui.ux_helper_dialogue_desc,"Settings, description of the Helper Dialogue toggle: tutorial lines spoken by the player character and NPCs",160,キャラクターやNPCがチュートリアルのヒントを出し、新規プレイヤーをサポートします。
++06536,中文(中华人民共和国),Language,15,中国語(中華人民共和国)
++06537,한국어,Language,15,韓国語
++06538,English,Language,15,英語
++06539,Français,Language,15,フランス語
++06540,Deutsch,Language,15,ドイツ語
++06541,Italiano,Language,15,イタリア語
++06542,中文(台灣),Language,15,中国語(台湾)
++06543,Polski,Language,15,ポーランド語
++06544,Русский,Language,15,ロシア語
++06545,Türkçe,Language,15,トルコ語
++06546,Português (Brasil),Language,15,ポルトガル語(ブラジル)
++06547,Español,Language,15,スペイン語
++06548,Español (América Latina),Language,15,スペイン語(ラテンアメリカ)
