@@ -11,8 +11,8 @@ generate-patch:
 	@echo "✓ Generated japanese.patch"
 
 deploy: generate-patch
-	cp japanese.csv meta.ini $(DEPLOYED_PATH)/
-	@echo "✓ Deployed japanese.csv and meta.ini to local mod directory"
+	cp japanese.csv meta.ini rounded-mplus-1c-medium.ttf $(DEPLOYED_PATH)/
+	@echo "✓ Deployed japanese.csv, meta.ini and font to local mod directory"
 
 publish: deploy
 	@if [ -z "$(STEAMCMD_USER)" ]; then \
