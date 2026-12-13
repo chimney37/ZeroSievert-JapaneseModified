@@ -9,6 +9,8 @@
 
 最新版ではRounded M+フォントを採用しています（詳細・配布条件は公式サイトを参照してください：[http://jikasei.me/font/rounded-mplus/about.html](http://jikasei.me/font/rounded-mplus/about.html)）。
 
+同梱のフォントはM+ FONT LICENSEで提供されており、本Modではルーブル記号（₽, U+20BD）のグリフを追加しています（詳細は`LICENSE`を参照）。
+
 また、このModはCabo Studio によって開発され、Modern Wolf によって公開された「Zero Sievert」に基づいています。
 本MODは独立したプロジェクトであり、公式の開発者とは関係ありません。
 
