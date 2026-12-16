@@ -1,0 +1,16 @@
+# ZeroSievert-JapaneseModified
+
+## Keep zerosievertmod.vdf in sync with meta.ini
+
+Whenever you change `meta.ini`, update `zerosievertmod.vdf` in the same change.
+`make publish` uploads to the Steam Workshop from the vdf, not from meta.ini.
+
+- `changenote` = `"<version> - <changeNote>"`, from meta.ini's `version` and
+  `changeNote` (e.g. `"v2.3.0 - Support the latest game update ..."`).
+- `title`: same as meta.ini's `title`.
+- `description`: if meta.ini's `description` changes, make the same change in
+  the vdf. The vdf uses real line breaks where meta.ini has literal `\n`. The
+  vdf's description also has extra closing paragraphs that meta.ini doesn't;
+  keep them.
+- The vdf is gitignored (it's local, with Windows paths), so editing it
+  creates no git diff. Say in your reply that you updated it.
