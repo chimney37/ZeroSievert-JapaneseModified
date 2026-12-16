@@ -1,5 +1,5 @@
---- "/mnt/d/SteamLibrary/steamapps/common/ZERO Sievert/ZS_vanilla/languages/japanese/japanese.csv"	2026-12-12 14:42:06.473518900 +0900
-+++ ./japanese.csv	2026-12-12 14:50:41.670692854 +0900
+--- "/mnt/d/SteamLibrary/steamapps/common/ZERO Sievert/ZS_vanilla/languages/japanese/japanese.csv"	2026-12-16 17:38:06.236741700 +0900
++++ ./japanese.csv	2026-12-16 17:43:11.466605345 +0900
 @@ -3,14 +3,14 @@
  00002,menu.main.resume_game,Main Menu,15,続ける
  00003,menu.main.load_game,Main Menu,15,ゲームをロード
@@ -4057,7 +4057,7 @@
  05506,ui.diff_desc_npc_drop_ammo,"Custom difficulty, Loot tab: description of the 'NPC Ammo Amount' rule. Panel about 500 px wide.",,敵が落とす弾薬の量の倍率。
  05507,ui.diff_desc_player_health,"Custom difficulty, Progression tab: description of the 'Character Health' rule. 'Injectors' are medical injection items. 'Your' = the player's. Panel about 500 px wide, wraps.",,基本の最大体力。スキル、食べ物、注射器で増加します。
  05508,ui.diff_desc_price_ammo,"Custom difficulty, Trading tab: description of the 'Price: Ammo' rule. Description panel about 500 px wide, wraps.",,トレーダーが売る弾薬の価格の倍率。
-@@ -5532,8 +5532,8 @@
+@@ -5532,11 +5532,11 @@
  05726,ui.saves_gear_value,Load Game save card: grey column heading over the value of the stash and of the last raid's kit. Short.,,装備の価値
  05727,ui.saves_kills_bosses_many,"Load Game save card, under 'Kills': number of boss enemies killed (2+). Last item of a comma-separated list.",,ボス[N]体
  05728,ui.saves_kills_bosses_one,"Load Game save card, under 'Kills': one boss enemy killed. Last item of a comma-separated list.",,ボス1体
@@ -4067,7 +4067,20 @@
 +05730,ui.saves_kills_mutants_one,"Load Game save card, under 'Kills': one mutant creature killed. Item of a comma-separated list.",,突然変異体1体
  05731,ui.saves_kills_people_many,"Load Game save card, under 'Kills': number of humans killed (0 or 2+). First item of a comma-separated list.",,人間[N]人
  05732,ui.saves_kills_people_one,"Load Game save card, under 'Kills': one human enemy killed. First item of a comma-separated list (people, mutants, bosses).",,人間1人
- 05733,ui.saves_kit_value,"Load Game save card, under 'Gear value': value of the gear the player carried into their last raid (expedition). 'Kit' = gear loadout. ₽ = the rouble sign, as the inventory shows money; keep it. One line in a ~320 px column, 24 px font; keep it short.",,前回のレイドのキット [AMOUNT] ₽
+-05733,ui.saves_kit_value,"Load Game save card, under 'Gear value': value of the gear the player carried into their last raid (expedition). 'Kit' = gear loadout. ₽ = the rouble sign, as the inventory shows money; keep it. One line in a ~320 px column, 24 px font; keep it short.",,前回のレイドのキット [AMOUNT] ₽
++05733,ui.saves_kit_value,"Load Game save card, under 'Gear value': value of the gear the player carried into their last raid (expedition). 'Kit' = gear loadout. ₽ = the rouble sign, as the inventory shows money; keep it. One line in a ~320 px column, 24 px font; keep it short.",,前回のレイドのキット [AMOUNT] ₽
+ 05734,ui.saves_latest,Load Game: a small stamp on the most recently saved game (drawn in capitals by code). Adjective: the newest save. Short.,,最新
+ 05735,ui.saves_level,"The character's experience level on a save card (Load Game, home Continue card, delete question). Short.",,レベル[LEVEL]
+ 05736,ui.saves_load_anyway,Button in the 'Mods are off' popup: load the saved game even though some of its mods are off. Fixed button about 330 px wide.,,このままロード
+@@ -5561,7 +5561,7 @@
+ 05755,ui.saves_raids_one_pct,"Load Game save card, under 'Raids': one raid (expedition) done, how many times the player got out alive and the success percentage. Column ~300 px, 24 px font.",,レイド1回、脱出[EXTRACTS]回（[PCT]%）
+ 05756,ui.saves_raids_zero,"Load Game save card, under 'Raids', when the player has not done any raids yet. A raid = one expedition into the Zone; 'extracted' = came back alive. Column ~300 px, 24 px font.",,レイド0回、脱出[EXTRACTS]回
+ 05757,ui.saves_slot_n,"Name of a save slot: 'Slot 3'. Shown big on each Load Game row (drawn in capitals by code, 64 px font), on the home Continue card, on the New Game 'Saving to' chip and in the delete question. Keep it short.",,スロット[SLOT]
+-05758,ui.saves_stash_value,"Load Game save card, under 'Gear value': total value of everything in the player's stash (storage at base). ₽ = the rouble sign, as the inventory shows money; keep it. One line in a ~320 px column, 24 px font.",,スタッシュ [AMOUNT] ₽
++05758,ui.saves_stash_value,"Load Game save card, under 'Gear value': total value of everything in the player's stash (storage at base). ₽ = the rouble sign, as the inventory shows money; keep it. One line in a ~320 px column, 24 px font.",,スタッシュ [AMOUNT] ₽
+ 05759,ui.saves_unreadable_not_loaded,Toast message when the player tries to load a corrupted saved game; the file was not changed.,,このセーブファイルは読み込めないため、ロードされませんでした。ファイルはそのまま残されています。
+ 05760,ui.settings_desc_aim_assist,"Settings screen, Controller tab: description of the 'Gamepad Aim Assist' slider. 'You' is the player. Panel about 500 px wide, wraps.",,ゲームパッドでエイムするとき、照準がターゲットに補正される強さ。
+ 05761,ui.settings_desc_ammo_icon,"Settings screen, Interface tab: description of the 'Show ammo icon' switch: an icon of the ammunition type loaded in the weapon next to the bullet count on the HUD. Panel about 500 px wide, wraps.",,HUDの弾数の横に、装填中の弾薬のアイコンを表示します。
 @@ -5573,7 +5573,7 @@
  05767,ui.settings_desc_fog_rain,"Settings screen, Display tab: description of the 'Fog/Rain Particles' switch (weather effects). Panel about 500 px wide, wraps.",,屋外の霧と雨、悪天候による暗さ。
  05768,ui.settings_desc_fullscreen,"Settings screen, Display tab: description of the 'Fullscreen' switch in the description panel. Panel about 500 px wide, wraps.",,ゲームを画面全体に表示します。
@@ -4126,32 +4139,20 @@
  06387,ui.ux_pda_rank_mythic,"User Interface, PDA",48,ミシックハンター
  06388,ui.ux_pda_level,"User Interface, PDA",24,レベル[N]
  06389,ui.ux_pda_pick,"User Interface, PDA",24,選択
-@@ -6152,9 +6152,22 @@
- 06527,credits.early_access_and,"Credits, heading line 1 of 2: EARLY ACCESS AND / 1.0 RELEASE CREDITS",48,アーリーアクセスおよび
- 06528,credits.release_credits_1_0,"Credits, heading line 2 of 2: EARLY ACCESS AND / 1.0 RELEASE CREDITS",48,1.0リリース クレジット
- 06529,ui.ux_dir_central,"The compass word for the middle of a raid map, in the set ui.ux_dir_n ... ui.ux_dir_nw (lower case, as those). Room: One word inside a sentence, as north / south-west.",16,中央
--06530,ui.pet_kennel_note_title,Underdogs: title of the note pinned to Nina's shut door (and its [F] interaction row) when the DLC is not owned,24,ニーナからのメモ
--06531,ui.pet_kennel_note_body,"Underdogs: the note on Nina's shut door. Nina, the dog trainer, is moving into the bunker with her dogs. Casual handwritten note.",90,犬たちと引っ越してくるよ。もうすぐ着くからね！
--06532,ui.pet_kennel_note_sign,Underdogs: signature under the note on Nina's door. Nina is a woman (feminine forms).,40,- ニーナ（ドッグトレーナー）
--06533,ui.ux_key_hints,"Settings, Interface tab, toggle row name: the key hint strips at the foot of the screen and the key prompts in the corner",32,キーヒントバー
--06534,ui.ux_key_hints_desc,"Settings, description of the Key hint bars toggle (ui.ux_key_hints)",160,画面下部のキーヒントと、画面隅のキー操作表示を表示します。
--06535,ui.ux_helper_dialogue_desc,"Settings, description of the Helper Dialogue toggle: tutorial lines spoken by the player character and NPCs",160,キャラクターやNPCがチュートリアルのヒントを出し、新規プレイヤーをサポートします。
-+06530,ui.pet_kennel_note_title,Underdogs: title of the note pinned to Nina's shut door (and its [F] interaction row) when the DLC is not owned,24,ニーナからのメモ
-+06531,ui.pet_kennel_note_body,"Underdogs: the note on Nina's shut door. Nina, the dog trainer, is moving into the bunker with her dogs. Casual handwritten note.",90,犬たちと引っ越してくるよ。もうすぐ着くからね！
-+06532,ui.pet_kennel_note_sign,Underdogs: signature under the note on Nina's door. Nina is a woman (feminine forms).,40,- ニーナ（ドッグトレーナー）
-+06533,ui.ux_key_hints,"Settings, Interface tab, toggle row name: the key hint strips at the foot of the screen and the key prompts in the corner",32,キーヒントバー
-+06534,ui.ux_key_hints_desc,"Settings, description of the Key hint bars toggle (ui.ux_key_hints)",160,画面下部のキーヒントと、画面隅のキー操作表示を表示します。
-+06535,ui.ux_helper_dialogue_desc,"Settings, description of the Helper Dialogue toggle: tutorial lines spoken by the player character and NPCs",160,キャラクターやNPCがチュートリアルのヒントを出し、新規プレイヤーをサポートします。
-+06536,中文(中华人民共和国),Language,15,中国語(中華人民共和国)
-+06537,한국어,Language,15,韓国語
-+06538,English,Language,15,英語
-+06539,Français,Language,15,フランス語
-+06540,Deutsch,Language,15,ドイツ語
-+06541,Italiano,Language,15,イタリア語
-+06542,中文(台灣),Language,15,中国語(台湾)
-+06543,Polski,Language,15,ポーランド語
-+06544,Русский,Language,15,ロシア語
-+06545,Türkçe,Language,15,トルコ語
-+06546,Português (Brasil),Language,15,ポルトガル語(ブラジル)
-+06547,Español,Language,15,スペイン語
-+06548,Español (América Latina),Language,15,スペイン語(ラテンアメリカ)
+@@ -6224,3 +6224,16 @@
+ 06599,ui.popup_cloud_side_cloud,"Save conflict popup: what the save in the Steam Cloud holds. [INFO] = level, play time and date, e.g. 'Level 12, 5h 14m, Today 14:30'; keep it.",,クラウド：[INFO]
+ 06600,ui.popup_cloud_use_cloud,"Button in the save conflict popup, beside 'Keep local save': use the saved game from the Steam Cloud instead (a backup of the local one is kept). Button ~520 px.",,クラウドのセーブデータを使用
+ 06601,ui.ws_pick_why_zs_plus,"Mods screen, Dev Picks tab: the developers' one-line reason for picking the Workshop mod 'ZS+', shown above the mod's own description. 'VIP wing' = a new area of the player's base with a bar and a casino. 'Installer' = a program the player must run once after subscribing. Panel about 488 px wide, at most 4 lines at 24 px.",,新しいボス、レイドイベント、カードゲーム、拠点のVIPエリアを追加。専用インストーラーが必要です。説明欄の手順に従ってください。
++06602,中文(中华人民共和国),Language,15,中国語(中華人民共和国)
++06603,한국어,Language,15,韓国語
++06604,English,Language,15,英語
++06605,Français,Language,15,フランス語
++06606,Deutsch,Language,15,ドイツ語
++06607,Italiano,Language,15,イタリア語
++06608,中文(台灣),Language,15,中国語(台湾)
++06609,Polski,Language,15,ポーランド語
++06610,Русский,Language,15,ロシア語
++06611,Türkçe,Language,15,トルコ語
++06612,Português (Brasil),Language,15,ポルトガル語(ブラジル)
++06613,Español,Language,15,スペイン語
++06614,Español (América Latina),Language,15,スペイン語(ラテンアメリカ)
