@@ -1,6 +1,6 @@
-LanguageCreate("japanese_fix","日本語(改)","japanese.csv","rounded-mplus-1c-medium.ttf")
-LanguageSetFontSizes("japanese_fix",[8,10,12,18,22,28])
-LanguageSetFontOffsets("japanese_fix",[
+LanguageCreate("japanese","日本語(改)","japanese.csv","rounded-mplus-1c-medium.ttf")
+LanguageSetFontSizes("japanese",[8,10,12,18,22,28])
+LanguageSetFontOffsets("japanese",[
 	{x : 0, y : 1,	linebreak_height : 16},
 	{x : 0, y : 1,	linebreak_height : 18},
 	{x : 0, y : 1,	linebreak_height : 20},

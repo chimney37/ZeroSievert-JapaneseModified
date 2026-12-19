@@ -1,5 +1,5 @@
---- "/mnt/d/SteamLibrary/steamapps/common/ZERO Sievert/ZS_vanilla/languages/japanese/japanese.csv"	2026-12-16 17:38:06.236741700 +0900
-+++ ./japanese.csv	2026-12-16 17:43:11.466605345 +0900
+--- "/mnt/d/SteamLibrary/steamapps/common/ZERO Sievert/ZS_vanilla/languages/japanese/japanese.csv"	2026-12-18 18:15:34.341360900 +0900
++++ ./japanese.csv	2026-12-19 15:17:04.819393095 +0900
 @@ -3,14 +3,14 @@
  00002,menu.main.resume_game,Main Menu,15,続ける
  00003,menu.main.load_game,Main Menu,15,ゲームをロード
@@ -4139,20 +4139,20 @@
  06387,ui.ux_pda_rank_mythic,"User Interface, PDA",48,ミシックハンター
  06388,ui.ux_pda_level,"User Interface, PDA",24,レベル[N]
  06389,ui.ux_pda_pick,"User Interface, PDA",24,選択
-@@ -6224,3 +6224,16 @@
- 06599,ui.popup_cloud_side_cloud,"Save conflict popup: what the save in the Steam Cloud holds. [INFO] = level, play time and date, e.g. 'Level 12, 5h 14m, Today 14:30'; keep it.",,クラウド：[INFO]
- 06600,ui.popup_cloud_use_cloud,"Button in the save conflict popup, beside 'Keep local save': use the saved game from the Steam Cloud instead (a backup of the local one is kept). Button ~520 px.",,クラウドのセーブデータを使用
+@@ -6226,3 +6226,16 @@
  06601,ui.ws_pick_why_zs_plus,"Mods screen, Dev Picks tab: the developers' one-line reason for picking the Workshop mod 'ZS+', shown above the mod's own description. 'VIP wing' = a new area of the player's base with a bar and a casino. 'Installer' = a program the player must run once after subscribing. Panel about 488 px wide, at most 4 lines at 24 px.",,新しいボス、レイドイベント、カードゲーム、拠点のVIPエリアを追加。専用インストーラーが必要です。説明欄の手順に従ってください。
-+06602,中文(中华人民共和国),Language,15,中国語(中華人民共和国)
-+06603,한국어,Language,15,韓国語
-+06604,English,Language,15,英語
-+06605,Français,Language,15,フランス語
-+06606,Deutsch,Language,15,ドイツ語
-+06607,Italiano,Language,15,イタリア語
-+06608,中文(台灣),Language,15,中国語(台湾)
-+06609,Polski,Language,15,ポーランド語
-+06610,Русский,Language,15,ロシア語
-+06611,Türkçe,Language,15,トルコ語
-+06612,Português (Brasil),Language,15,ポルトガル語(ブラジル)
-+06613,Español,Language,15,スペイン語
-+06614,Español (América Latina),Language,15,スペイン語(ラテンアメリカ)
+ 06602,settings.cpu_limit,"Settings, Display row name (a choice: Auto / Off / 2 / 4 = how many CPU cores the game may use)",32,CPUコア数の制限
+ 06603,settings.cpu_limit_desc,Settings tooltip of CPU Core Limit. 'Auto' and the numbers 2 and 4 are the row's choices; use the same word as the Auto choice (ui.ux_health_bars_auto).,512,ゲームが使用するCPUコア数を制限します。ゲームが固まり、エラーなしで終了する場合は2か4を試してください。オートでは、この問題が確認されているノートPC用プロセッサーでのみ制限します。
++06604,中文(中华人民共和国),Language,15,中国語(中華人民共和国)
++06605,한국어,Language,15,韓国語
++06606,English,Language,15,英語
++06607,Français,Language,15,フランス語
++06608,Deutsch,Language,15,ドイツ語
++06609,Italiano,Language,15,イタリア語
++06610,中文(台灣),Language,15,中国語(台湾)
++06611,Polski,Language,15,ポーランド語
++06612,Русский,Language,15,ロシア語
++06613,Türkçe,Language,15,トルコ語
++06614,Português (Brasil),Language,15,ポルトガル語(ブラジル)
++06615,Español,Language,15,スペイン語
++06616,Español (América Latina),Language,15,スペイン語(ラテンアメリカ)
