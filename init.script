@@ -1,6 +1,6 @@
-LanguageCreate("japanese","日本語(改)","japanese.csv","rounded-mplus-1c-medium.ttf")
-LanguageSetFontSizes("japanese",[8,10,12,18,22,28])
-LanguageSetFontOffsets("japanese",[
+LanguageCreate("japanese_fix","日本語(改)","japanese.csv","rounded-mplus-1c-medium.ttf")
+LanguageSetFontSizes("japanese_fix",[8,10,12,18,22,28])
+LanguageSetFontOffsets("japanese_fix",[
 	{x : 0, y : 1,	linebreak_height : 16},
 	{x : 0, y : 1,	linebreak_height : 18},
 	{x : 0, y : 1,	linebreak_height : 20},
@@ -9,8 +9,8 @@ LanguageSetFontOffsets("japanese",[
 	{x : 0, y : 3,	linebreak_height : 36}
 ])
 
--- The game's own Japanese, kept selectable as 日本語: the line above replaces
--- the built-in "japanese" entry (so the Underdogs DLC finds its Japanese text
--- for 日本語(改)). make deploy copies japanese_original.csv and silver.ttf from
--- the game's ZS_vanilla folder. The DLC shows English under this entry.
-LanguageCreate("japanese_original","日本語","japanese_original.csv","silver.ttf")
+-- Underdogs DLC: under "japanese_fix" the DLC falls back to its English text.
+-- These rows translate that text by its English wording (see
+-- tools/dlc_strings.py); make deploy builds them from the DLC's dlc.json.
+LanguageAddStrings("english","dlc_underdogs_en.csv")
+LanguageAddStrings("japanese_fix","dlc_underdogs_ja.csv")

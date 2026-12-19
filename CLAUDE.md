@@ -14,3 +14,13 @@ Whenever you change `meta.ini`, update `zerosievertmod.vdf` in the same change.
   keep them.
 - The vdf is gitignored (it's local, with Windows paths), so editing it
   creates no git diff. Say in your reply that you updated it.
+
+## Underdogs DLC text
+
+The DLC's text is in `DLC/Underdogs/dlc.json`, keyed by language id, so under
+`japanese_fix` it falls back to English. `make deploy` runs
+`tools/dlc_strings.py`, which turns the DLC's English/Japanese pairs into rows
+keyed by the English text; `init.script` loads them with `LanguageAddStrings`.
+Don't register the mod's language as `japanese` to get the DLC text: the game
+then loads its built-in Japanese at startup and ignores the mod's until the
+player switches languages.
