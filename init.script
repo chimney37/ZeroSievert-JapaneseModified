@@ -14,3 +14,17 @@ LanguageSetFontOffsets("japanese_fix",[
 -- tools/dlc_strings.py); make deploy builds them from the DLC's dlc.json.
 LanguageAddStrings("english","dlc_underdogs_en.csv")
 LanguageAddStrings("japanese_fix","dlc_underdogs_ja.csv")
+
+-- New pet items have no rows in the game's language files, so they showed
+-- their English gamedata names in every language. Point them at descriptors;
+-- extra_strings.csv has the English and Japanese rows for them.
+ItemSetName("dog_food","item.name.dog_food")
+ItemSetDescription("dog_food","item.desc.dog_food")
+ItemSetName("cat_food","item.name.cat_food")
+ItemSetDescription("cat_food","item.desc.cat_food")
+ItemSetName("pet_biscuit","item.name.pet_biscuit")
+ItemSetDescription("pet_biscuit","item.desc.pet_biscuit")
+ItemSetName("tennis_ball","item.name.tennis_ball")
+ItemSetDescription("tennis_ball","item.desc.tennis_ball")
+ItemSetName("cat_treat","item.name.cat_treat")
+ItemSetDescription("cat_treat","item.desc.cat_treat")

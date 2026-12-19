@@ -15,7 +15,7 @@ generate-patch:
 deploy: generate-patch
 	cp japanese.csv meta.ini init.script rounded-mplus-1c-medium.ttf $(DEPLOYED_PATH)/
 	@echo "✓ Deployed japanese.csv, meta.ini, init.script and font to local mod directory"
-	python3 -I tools/dlc_strings.py $(DLC_JSON) build
+	python3 -I tools/dlc_strings.py $(DLC_JSON) build extra_strings.csv
 	cp build/dlc_underdogs_en.csv build/dlc_underdogs_ja.csv $(DEPLOYED_PATH)/
 
 publish: deploy

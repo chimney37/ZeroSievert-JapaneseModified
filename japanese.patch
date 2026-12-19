@@ -1,5 +1,5 @@
 --- "/mnt/d/SteamLibrary/steamapps/common/ZERO Sievert/ZS_vanilla/languages/japanese/japanese.csv"	2026-12-18 18:15:34.341360900 +0900
-+++ ./japanese.csv	2026-12-19 15:17:04.819393095 +0900
++++ ./japanese.csv	2026-12-19 15:51:37.890916709 +0900
 @@ -3,14 +3,14 @@
  00002,menu.main.resume_game,Main Menu,15,続ける
  00003,menu.main.load_game,Main Menu,15,ゲームをロード
@@ -1069,7 +1069,7 @@
  00901,ui.difficulty,User Interface,40,難易度
  00902,ui.due_to_pixel_art_scaling_resolution,User Interface,128,ピクセルアートスケールのため、解像度の変更はウィンドウモードでのみ有効です。
  00903,ui.equipment_1,User Interface,40,装備1
-@@ -915,10 +915,10 @@
+@@ -915,11 +915,11 @@
  00914,ui.exit_to_main_menu,User Interface,40,メインメニューに戻る
  00915,ui.explosive,User Interface,40,爆発物
  00916,ui.fast,User Interface,40,早い
@@ -1079,10 +1079,12 @@
 +00918,ui.gameanalytics_privacy_policy,User Interface,40,ゲームデータ解析の個人情報保護方針
  00919,ui.gameplay,User Interface,40,ゲームプレイ
 -00920,ui.how_long_do_you_want_to_sleep,User Interface,60,どのぐらい眠りますか？
+-00921,ui.impact,User Interface,40,威力
 +00920,ui.how_long_do_you_want_to_sleep,User Interface,60,どのくらい眠りますか？
- 00921,ui.impact,User Interface,40,威力
++00921,ui.impact,User Interface,40,着弾
  00922,ui.install,User Interface,40,設置
  00923,ui.items_info,User Interface,40,アイテム情報
+ 00924,ui.keep,User Interface,40,保持する
 @@ -935,7 +935,7 @@
  00934,ui.play_without_analytics,User Interface,40,分析なしでプレイする
  00935,ui.player_needs,User Interface,40,プレイヤーのステータス

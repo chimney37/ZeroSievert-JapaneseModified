@@ -1,0 +1,11 @@
+﻿Descriptor,English,Japanese
+item.name.dog_food,Dog Food,ドッグフード
+item.desc.dog_food,"Canned dog food. Cheaper than tushonka, and you can taste why.",犬用の缶詰。トゥションカより安いが、食べてみればその理由がわかる。
+item.name.cat_food,Tuna Cat Food,ツナのキャットフード
+item.desc.cat_food,"Canned tuna for cats. Smells like a fish market in July. Edible, technically.",猫用のツナ缶。真夏の魚市場のようなにおいがする。一応、食べられる。
+item.name.pet_biscuit,Pet Biscuit,ペットビスケット
+item.desc.pet_biscuit,"A crunchy bone-shaped dog biscuit. Edible, barely. A dog would love it.",骨の形をしたカリカリの犬用ビスケット。かろうじて食べられる。犬なら大喜びだ。
+item.name.tennis_ball,Tennis Ball,テニスボール
+item.desc.tennis_ball,A slightly chewed tennis ball. Somebody's dog misses it.,少しかじられたテニスボール。どこかの犬が恋しがっている。
+item.name.cat_treat,Cat Treat,猫用おやつ
+item.desc.cat_treat,A crunchy fish-shaped cat treat. Cats go mad for it. So do some dogs.,魚の形をしたカリカリの猫用おやつ。猫は夢中になる。犬にも夢中になるやつがいる。
