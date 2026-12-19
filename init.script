@@ -8,3 +8,9 @@ LanguageSetFontOffsets("japanese",[
 	{x : 0, y : 2,	linebreak_height : 30},
 	{x : 0, y : 3,	linebreak_height : 36}
 ])
+
+-- The game's own Japanese, kept selectable as 日本語: the line above replaces
+-- the built-in "japanese" entry (so the Underdogs DLC finds its Japanese text
+-- for 日本語(改)). make deploy copies japanese_original.csv and silver.ttf from
+-- the game's ZS_vanilla folder. The DLC shows English under this entry.
+LanguageCreate("japanese_original","日本語","japanese_original.csv","silver.ttf")

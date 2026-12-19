@@ -11,6 +11,8 @@
 
 同梱のフォントはM+ FONT LICENSEで提供されており、本Modではルーブル記号（₽, U+20BD）のグリフを追加しています（詳細は`LICENSE`を参照）。
 
+「日本語」（ゲーム本来の日本語訳）の選択肢では、ゲーム同梱のSilverフォント（© 2019 Poppy Works、[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)、[https://poppyworks.itch.io/silver](https://poppyworks.itch.io/silver)）を使用しています。同梱のファイルはZERO Sievert開発元がグリフを追加した改変版で、`make deploy`時にゲームのフォルダからコピーされます。
+
 また、このModはCabo Studio によって開発され、Modern Wolf によって公開された「Zero Sievert」に基づいています。
 本MODは独立したプロジェクトであり、公式の開発者とは関係ありません。
 

@@ -5,14 +5,18 @@ STEAMCMD := /mnt/d/Modding/steamcmd/steamcmd.exe
 STEAMCMD_USER :=
 VDF_FILE := zerosievertmod.vdf
 DEPLOYED_PATH := /mnt/d/SteamLibrary/steamapps/common/ZERO\ Sievert/Mods/JapaneseModified
+VANILLA_JA := /mnt/d/SteamLibrary/steamapps/common/ZERO\ Sievert/ZS_vanilla/languages/japanese
 
 generate-patch:
-	diff -u /mnt/d/SteamLibrary/steamapps/common/ZERO\ Sievert/ZS_vanilla/languages/japanese/japanese.csv ./japanese.csv > japanese.patch || true
+	diff -u $(VANILLA_JA)/japanese.csv ./japanese.csv > japanese.patch || true
 	@echo "✓ Generated japanese.patch"
 
 deploy: generate-patch
 	cp japanese.csv meta.ini init.script rounded-mplus-1c-medium.ttf $(DEPLOYED_PATH)/
+	cp $(VANILLA_JA)/japanese.csv $(DEPLOYED_PATH)/japanese_original.csv
+	cp $(VANILLA_JA)/silver.ttf $(DEPLOYED_PATH)/silver.ttf
 	@echo "✓ Deployed japanese.csv, meta.ini, init.script and font to local mod directory"
+	@echo "✓ Deployed the game's own Japanese (japanese_original.csv, silver.ttf) for the 日本語 entry"
 
 publish: deploy
 	@if [ -z "$(STEAMCMD_USER)" ]; then \
