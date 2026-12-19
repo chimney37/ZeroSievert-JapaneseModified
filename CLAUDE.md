@@ -23,8 +23,10 @@ The DLC's text is in `DLC/Underdogs/dlc.json`, keyed by language id, so under
 keyed by the English text; `init.script` loads them with `LanguageAddStrings`.
 Checked in game: this works for Nina's fixed dialogue lines and the
 interaction prompts (rows are generated per pet name for those), but not for
-the adoption screen, popups, puppy item names or Nina's lines that name the
-pet; the mod can't change those.
+the adoption screen, popups, bark bubbles, puppy item names or Nina's lines
+that name the pet; the mod can't change those. Rows that don't take effect
+(bark bubbles, Nina's lines with names) are kept anyway, in case a game
+update starts translating that text: don't remove them.
 
 Items with no rows in the game's language files (new pet items) are pointed
 at descriptors with `ItemSetName` / `ItemSetDescription` in `init.script`;

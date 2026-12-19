@@ -20,18 +20,27 @@ since the game shows them with the name already in. Checked in game: this
 works for the interaction prompts ("Nuggetをなでる"), but Nina's dialogue
 lines with a name stay English even so. A pet the player renamed keeps the
 English prompts. Bark bubbles ("Woof!|Arf!") are stored as choices
-and shown one at a time, so each choice gets its own row too.
+and shown one at a time, so each choice gets its own row. The game doesn't
+translate the bubbles yet (checked in game); the rows are kept in case a
+game update starts to.
 
 Rows from extra_strings.csv (Descriptor,English,Japanese) are added as they
 are: text for things the game has no rows for in any language, such as the
 names of new items (init.script points those items at these descriptors with
 ItemSetName / ItemSetDescription).
 
-Usage: python3 -I tools/dlc_strings.py <dlc.json> <out_dir> [extra_strings.csv]
+Gift messages ("[NAME] brought you something: [ITEM] (in its pack)") are
+filled in for every name and every item in the DLC's gift list, with the
+item's name as 日本語(改) shows it: the game puts the translated item name in
+before showing the line.
+
+Usage: python3 -I tools/dlc_strings.py <dlc.json> <out_dir> <extra_strings.csv>
+           <english.csv> <japanese.csv> <gamedata_dir>
 """
 import csv
 import json
 import os
+import re
 import sys
 
 PREFIX_EN = "[KEEPER]: "
@@ -44,7 +53,36 @@ def fill(template, values):
     return template
 
 
-def main(dlc_json, out_dir, extra_csv=None):
+def item_names_ja(item_ids, extra, english_csv, japanese_csv, gamedata_dir):
+    """Map item id -> the item's name as the mod's Japanese shows it."""
+    names_en = {}
+    pat = re.compile(r'"([^"]+)"\s*:\s*\{\s*"basic"\s*:\s*\{([^{}]*)\}')
+    for f in sorted(os.listdir(gamedata_dir)):
+        if f.endswith(".json"):
+            with open(os.path.join(gamedata_dir, f), encoding="utf-8-sig", errors="replace") as fh:
+                for m in pat.finditer(fh.read()):
+                    n = re.search(r'"name" ?: ?"([^"]*)"', m.group(2))
+                    if n:
+                        names_en.setdefault(m.group(1), n.group(1))
+    with open(english_csv, encoding="utf-8-sig", newline="") as fh:
+        desc_by_text = {}
+        for r in list(csv.reader(fh))[1:]:
+            desc_by_text.setdefault(r[4].strip().lower(), r[1])
+    with open(japanese_csv, encoding="utf-8-sig", newline="") as fh:
+        ja_by_desc = {r[1]: r[4] for r in list(csv.reader(fh))[1:]}
+    ja_by_desc.update({d: j for d, _, j in extra})
+    out = {}
+    for item in item_ids:
+        for desc in (f"item.name.{item}", desc_by_text.get(names_en.get(item, "").strip().lower())):
+            if desc in ja_by_desc:
+                out[item] = ja_by_desc[desc]
+                break
+        else:
+            print(f"  (no Japanese name for gift item {item})")
+    return out
+
+
+def main(dlc_json, out_dir, extra_csv, english_csv, japanese_csv, gamedata_dir):
     with open(dlc_json, encoding="utf-8-sig") as f:
         data = json.load(f)
     strings = data["strings"]
@@ -86,6 +124,18 @@ def main(dlc_json, out_dir, extra_csv=None):
                 j_bare = j[len("ニーナ："):] if j.startswith("ニーナ：") else j
                 pairs.setdefault(e[len("Nina: "):], j_bare)
 
+    with open(extra_csv, encoding="utf-8-sig", newline="") as f:
+        extra = [tuple(r[:3]) for r in list(csv.reader(f))[1:] if len(r) >= 3 and all(r[:3])]
+
+    items = item_names_ja(data.get("pet_gifts", {}), extra, english_csv, japanese_csv, gamedata_dir)
+    for key in ("gift", "dig_found", "pickup"):
+        if key not in en or key not in ja:
+            continue
+        for item_ja in items.values():
+            for n in (names if "[NAME]" in en[key] else [""]):
+                pairs.setdefault(fill(en[key], {"[NAME]": n, "[ITEM]": item_ja}),
+                                 fill(ja[key], {"[NAME]": n, "[ITEM]": item_ja}))
+
     breeds = [k for k in en if k.startswith("breed_") and k in ja]
     coats = [k for k in en if k.startswith("coat_") and k in ja]
     for b in breeds:
@@ -97,10 +147,7 @@ def main(dlc_json, out_dir, extra_csv=None):
             t = "item_puppy_name_coat"
             pairs.setdefault(fill(en[t], tags(en)), fill(ja[t], tags(ja)))
 
-    rows = [(en_text, en_text, ja_text) for en_text, ja_text in pairs.items()]
-    if extra_csv:
-        with open(extra_csv, encoding="utf-8-sig", newline="") as f:
-            rows += [tuple(r[:3]) for r in list(csv.reader(f))[1:] if len(r) >= 3 and all(r[:3])]
+    rows = [(en_text, en_text, ja_text) for en_text, ja_text in pairs.items()] + extra
 
     os.makedirs(out_dir, exist_ok=True)
     for name, col in (("dlc_underdogs_en.csv", 1), ("dlc_underdogs_ja.csv", 2)):
@@ -113,4 +160,4 @@ def main(dlc_json, out_dir, extra_csv=None):
 
 
 if __name__ == "__main__":
-    main(*sys.argv[1:4])
+    main(*sys.argv[1:7])

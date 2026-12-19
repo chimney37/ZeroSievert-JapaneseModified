@@ -6,6 +6,8 @@ STEAMCMD_USER :=
 VDF_FILE := zerosievertmod.vdf
 DEPLOYED_PATH := /mnt/d/SteamLibrary/steamapps/common/ZERO\ Sievert/Mods/JapaneseModified
 DLC_JSON := /mnt/d/SteamLibrary/steamapps/common/ZERO\ Sievert/DLC/Underdogs/dlc.json
+VANILLA_EN := /mnt/d/SteamLibrary/steamapps/common/ZERO\ Sievert/ZS_vanilla/languages/english
+GAMEDATA := /mnt/d/SteamLibrary/steamapps/common/ZERO\ Sievert/ZS_vanilla/gamedata
 VANILLA_JA := /mnt/d/SteamLibrary/steamapps/common/ZERO\ Sievert/ZS_vanilla/languages/japanese
 
 generate-patch:
@@ -15,7 +17,7 @@ generate-patch:
 deploy: generate-patch
 	cp japanese.csv meta.ini init.script rounded-mplus-1c-medium.ttf $(DEPLOYED_PATH)/
 	@echo "✓ Deployed japanese.csv, meta.ini, init.script and font to local mod directory"
-	python3 -I tools/dlc_strings.py $(DLC_JSON) build extra_strings.csv
+	python3 -I tools/dlc_strings.py $(DLC_JSON) build extra_strings.csv $(VANILLA_EN)/english.csv japanese.csv $(GAMEDATA)
 	cp build/dlc_underdogs_en.csv build/dlc_underdogs_ja.csv $(DEPLOYED_PATH)/
 
 publish: deploy
