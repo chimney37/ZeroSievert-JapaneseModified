@@ -34,6 +34,11 @@ filled in for every name and every item in the DLC's gift list, with the
 item's name as 日本語(改) shows it: the game puts the translated item name in
 before showing the line.
 
+Container names ("Marat Loginov") in the game's chest.json differ in case from
+the English rows ("marat loginov"), so the game finds no translation for them
+in any language. Each gets a row with its exact wording -> the Japanese of the
+English row it matches when case is ignored.
+
 Usage: python3 -I tools/dlc_strings.py <dlc.json> <out_dir> <extra_strings.csv>
            <english.csv> <japanese.csv> <gamedata_dir>
 """
@@ -79,6 +84,26 @@ def item_names_ja(item_ids, extra, english_csv, japanese_csv, gamedata_dir):
                 break
         else:
             print(f"  (no Japanese name for gift item {item})")
+    return out
+
+
+def chest_names(english_csv, japanese_csv, gamedata_dir):
+    """Exact chest.json name -> Japanese, where the English row differs only in case."""
+    with open(english_csv, encoding="utf-8-sig", newline="") as fh:
+        en_rows = list(csv.reader(fh))[1:]
+    exact = {r[4] for r in en_rows}
+    by_lower = {}
+    for r in en_rows:
+        by_lower.setdefault(r[4].strip().lower(), r[1])
+    with open(japanese_csv, encoding="utf-8-sig", newline="") as fh:
+        ja_by_desc = {r[1]: r[4] for r in list(csv.reader(fh))[1:]}
+    with open(os.path.join(gamedata_dir, "chest.json"), encoding="utf-8-sig", errors="replace") as fh:
+        names = re.findall(r'"name"\s*:\s*"([^"]+)"', fh.read())
+    out = {}
+    for n in names:
+        desc = by_lower.get(n.strip().lower())
+        if n not in exact and desc and ja_by_desc.get(desc):
+            out[n] = ja_by_desc[desc]
     return out
 
 
@@ -135,6 +160,8 @@ def main(dlc_json, out_dir, extra_csv, english_csv, japanese_csv, gamedata_dir):
             for n in (names if "[NAME]" in en[key] else [""]):
                 pairs.setdefault(fill(en[key], {"[NAME]": n, "[ITEM]": item_ja}),
                                  fill(ja[key], {"[NAME]": n, "[ITEM]": item_ja}))
+
+    pairs.update(chest_names(english_csv, japanese_csv, gamedata_dir))
 
     breeds = [k for k in en if k.startswith("breed_") and k in ja]
     coats = [k for k in en if k.startswith("coat_") and k in ja]

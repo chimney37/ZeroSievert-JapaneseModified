@@ -28,6 +28,10 @@ that name the pet; the mod can't change those. Rows that don't take effect
 (bark bubbles, Nina's lines with names) are kept anyway, in case a game
 update starts translating that text: don't remove them.
 
+The same script adds rows for container names in the game's `chest.json` that
+differ from their English row only in case ("Marat Loginov" vs
+"marat loginov"), which otherwise stay English in every language.
+
 Items with no rows in the game's language files (new pet items) are pointed
 at descriptors with `ItemSetName` / `ItemSetDescription` in `init.script`;
 their English and Japanese text is in `extra_strings.csv`.
